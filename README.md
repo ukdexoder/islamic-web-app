@@ -2,6 +2,8 @@
 
 Interactive Islamic web app about Shaytan (Satan) as humanity's enemy, sourced only from the Qur'an, Sahih al-Bukhari and Sahih Muslim, with references.
 
+Live site: https://ukdexoder.github.io/islamic-web-app/
+
 Features:
 - Interactive diagrams, timeline and tactic tabs
 - 8-layer Shield section
@@ -11,6 +13,4 @@ Features:
 
 ## Run it
 
-Open `index.html` in a browser. It is a single self-contained file - no build step and no server needed.
-
-Private repository - for the owner only.
+Open `index.html` in a browser, or visit the live site above. It is a single self-contained file - no build step and no server needed.
