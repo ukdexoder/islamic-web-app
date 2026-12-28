@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>Know Your Enemy — Satan in the Qur'an & Sunnah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --emerald:#0a2e29; --emerald2:#0f453d; --teal:#147a6b; --gold:#c9a86a; --gold2:#e8c87a; --gold-dark:#9a7d3f;
+  --bg:#fdfaf3; --bg2:#f3ecdc; --card:#ffffff; --ink:#13201d; --muted:#5a6b66; --line:#e6dcc3;
+  --red:#8b2635; --shadow:0 18px 40px rgba(10,46,41,.12);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0a1513; --bg2:#0e201d; --card:#122622; --ink:#eef3ec; --muted:#a9bab3; --line:#233a35; --shadow:0 18px 40px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:"Outfit",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+body.ur{font-family:"Noto Nastaliq Urdu","Outfit",serif;line-height:2.05}
+body.ur h1,body.ur h2,body.ur h3{font-family:"Noto Nastaliq Urdu",serif;line-height:1.9}
+body.ur .kicker,body.ur .pill,body.ur .ref,body.ur .stat span,body.ur .qmeta{font-family:"Outfit",sans-serif;line-height:1.5}
+body.ur p,body.ur blockquote,body.ur .opt,body.ur button,body.ur a{line-height:2}
+a{color:inherit} button{min-height:44px;cursor:pointer;font-family:inherit}
+.arabic{font-family:"Amiri",serif;direction:rtl}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;line-height:.95;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(10,46,41,.97);backdrop-filter:blur(10px);color:#fff;border-bottom:3px solid var(--gold)}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;max-width:1180px;margin:0 auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em;font-size:14px;text-transform:uppercase}
+.logo-mark{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:20px;background:#0f453d;flex:0 0 42px}
+.navlinks{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.navlinks a{text-decoration:none;font-size:13.5px;font-weight:600;padding:10px 12px;border-radius:999px;opacity:.92}
+.navlinks a:hover{background:rgba(255,255,255,.12);opacity:1}
+.navlinks a.quizlink{background:var(--gold);color:#0a2e29}
+.lang-toggle{display:flex;background:rgba(255,255,255,.12);border:1px solid rgba(232,200,122,.6);border-radius:999px;padding:3px;gap:3px}
+.lang-toggle button{border:none;background:transparent;color:#fff;font-weight:800;font-size:13.5px;padding:8px 14px;border-radius:999px;min-height:38px}
+.lang-toggle button.active{background:var(--gold);color:#0a2e29}
+.lang-toggle button.ur-btn{font-family:"Noto Nastaliq Urdu",serif;font-size:15px;line-height:1.4}
+@media(max-width:760px){.navlinks a:not(.quizlink){display:none}}
+.hero{background:var(--emerald);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;opacity:.16;background-image:radial-gradient(circle at 1px 1px, #e8c87a 1px, transparent 0);background-size:28px 28px}
+.hero:after{content:"۞";position:absolute;right:-30px;top:10px;font-size:340px;line-height:1;color:rgba(232,200,122,.08);font-family:"Amiri",serif}
+[dir="rtl"] .hero:after{right:auto;left:-30px}
+.hero-in{position:relative;z-index:1;padding:64px 0 54px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+@media(max-width:860px){.hero-in{grid-template-columns:1fr}}
+.bismillah{font-family:"Amiri",serif;font-size:28px;color:var(--gold2);margin-bottom:14px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(232,200,122,.5);color:#ffe9a8;padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.hero h1{font-size:clamp(52px,8vw,96px);font-weight:700}
+body.ur .hero h1{font-size:clamp(34px,5.5vw,58px)}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.hero p.lead{font-size:19px;color:#d7e6e0;max-width:620px;margin:18px 0 22px}
+.hero-verse{background:#fff;color:#10201c;border-radius:20px;padding:24px;box-shadow:var(--shadow);transform:rotate(1.2deg)}
+[dir="rtl"] .hero-verse{transform:rotate(-1.2deg)}
+.hero-verse .arabic{font-size:26px;line-height:1.9;color:var(--emerald);text-align:center}
+.hero-verse p{font-size:16.5px;font-style:italic;text-align:center;margin:10px 0}
+.ref{display:inline-block;background:var(--emerald);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;padding:6px 10px;border-radius:999px}
+.ref.gold{background:var(--gold);color:#231a00}.ref.light{background:#eef3ec;color:#0a2e29;border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px;text-align:center}
+.stat b{font-family:"Cormorant Garamond",serif;font-size:34px;display:block;color:var(--gold2)}
+.stat span{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#cfe0da}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:999px;padding:13px 20px;font-weight:800;text-decoration:none;font-size:15px}
+.btn-gold{background:var(--gold);color:#1d1700}.btn-white{background:#fff;color:var(--emerald)}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap}
+section{padding:68px 0}
+section.alt{background:var(--bg2)}
+.kicker{color:var(--gold-dark);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+.sec-head{max-width:760px;margin-bottom:28px}
+.sec-head h2{font-size:clamp(38px,5vw,58px);margin:8px 0 10px}
+body.ur .sec-head h2{font-size:clamp(28px,4vw,42px)}
+.sec-head p{color:var(--muted);font-size:17px;margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:860px){.grid3,.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 6px 24px rgba(0,0,0,.04)}
+.card h3{font-size:28px;margin-bottom:8px}
+body.ur .card h3{font-size:22px}
+.card p{color:var(--muted)}
+.iconbox{width:52px;height:52px;border-radius:14px;background:var(--emerald);color:var(--gold2);display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+.verse-card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:18px;padding:22px}
+.verse-card .arabic{font-size:22px;line-height:1.9;color:var(--emerald2);margin-bottom:8px}
+@media(prefers-color-scheme:dark){.verse-card .arabic{color:var(--gold2)}}
+.verse-card blockquote{margin:0;font-size:16.5px;font-style:italic}
+.verse-card footer{margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.hadith-card{background:#102f2a;color:#eef6f1;border-radius:20px;padding:24px;border:1px solid #1d4a42}
+.hadith-card blockquote{margin:0;font-size:17px;font-style:italic}
+.hadith-card p{color:#bcd2c9}
+.source-note{background:#fff7d6;border:1px solid #ecd27a;color:#5c4a00;border-radius:14px;padding:14px 16px;font-size:14.5px}
+@media(prefers-color-scheme:dark){.source-note{background:#2a2410;color:#ffe9a8;border-color:#5c4a00}}
+.timeline{display:grid;grid-template-columns:300px 1fr;gap:18px}
+@media(max-width:860px){.timeline{grid-template-columns:1fr}}
+.tl-btns{display:flex;flex-direction:column;gap:10px}
+@media(max-width:860px){.tl-btns{display:grid;grid-template-columns:1fr 1fr}.tl-btn{min-width:0}}
+.tl-btn{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px;font-weight:700}
+[dir="rtl"] .tl-btn{text-align:right}
+.tl-btn.active{border-color:var(--emerald);background:var(--emerald);color:#fff}
+.tl-btn small{display:block;font-weight:500;opacity:.75;margin-top:2px}
+.tl-panel{background:var(--emerald);color:#fff;border-radius:24px;padding:30px;min-height:340px;position:relative;overflow:hidden}
+.tl-panel:after{content:attr(data-num);position:absolute;right:10px;bottom:-38px;font-family:"Cormorant Garamond",serif;font-size:180px;color:rgba(255,255,255,.07);line-height:1}
+.tl-panel h3{font-size:36px;color:var(--gold2)}
+body.ur .tl-panel h3{font-size:26px}
+.tl-panel .arabic{font-size:24px;line-height:1.9;color:#ffeeb0}
+.tl-panel p{color:#d9e8e2;max-width:640px}
+.compass-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+@media(max-width:860px){.compass-wrap{grid-template-columns:1fr}}
+.compass{position:relative;width:min(420px,88vw);aspect-ratio:1;margin:0 auto}
+.compass .center{position:absolute;inset:32%;background:var(--emerald);color:#fff;border-radius:50%;display:grid;place-items:center;text-align:center;padding:14px;border:4px solid var(--gold);z-index:2}
+.compass .center b{font-family:"Cormorant Garamond",serif;font-size:24px;line-height:1}
+body.ur .compass .center b{font-family:"Noto Nastaliq Urdu",serif;font-size:20px}
+.dir-btn{position:absolute;width:34%;padding:12px;border-radius:16px;border:2px solid var(--line);background:var(--card);font-weight:800;box-shadow:var(--shadow)}
+.dir-btn.active{background:var(--red);color:#fff;border-color:var(--red)}
+.dir-front{top:0;left:33%}.dir-back{bottom:0;left:33%}.dir-right{right:0;top:33%}.dir-left{left:0;top:33%}
+.dir-info{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.dir-info h3{font-size:32px}
+body.ur .dir-info h3{font-size:24px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab{border:2px solid var(--line);background:var(--card);border-radius:999px;padding:10px 16px;font-weight:800}
+.tab.active{background:var(--red);color:#fff;border-color:var(--red)}
+.tactic-panel{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}
+@media(max-width:860px){.tactic-panel{grid-template-columns:1fr}}
+.whisper{background:#1a1114;color:#ffd9de;border-radius:20px;padding:24px;border:1px dashed #a34a5a}
+.whisper b{color:#ff9aaa}
+.shield-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:860px){.shield-grid{grid-template-columns:1fr 1fr}}
+.shield-btn{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px;text-align:left}
+[dir="rtl"] .shield-btn{text-align:right}
+.shield-btn.active{border-color:var(--teal);background:#e6f4f0;color:#0a2e29}
+@media(prefers-color-scheme:dark){.shield-btn.active{background:#14332d;color:#fff}}
+.shield-btn .n{width:36px;height:36px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font-weight:900;margin-bottom:10px;color:#231a00}
+.shield-detail{margin-top:16px}
+.quizbox{background:var(--emerald);color:#fff;border-radius:28px;padding:28px;overflow:hidden;position:relative}
+.quizbox:before{content:"";position:absolute;inset:0;opacity:.1;background-image:radial-gradient(circle at 1px 1px,#e8c87a 1px,transparent 0);background-size:24px 24px}
+.quiz-inner{position:relative;z-index:1}
+.progress{height:10px;background:rgba(255,255,255,.18);border-radius:999px;overflow:hidden;margin:14px 0 20px}
+.progress i{display:block;height:100%;background:var(--gold2);width:5%;transition:width .35s}
+.qmeta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#ffe9a8;font-weight:800}
+.quizbox h3{font-size:clamp(28px,4vw,40px);margin:10px 0 18px;color:#fff}
+body.ur .quizbox h3{font-size:clamp(22px,3.2vw,30px)}
+.options{display:grid;gap:10px}
+.opt{width:100%;text-align:left;background:#fff;color:#13201d;border:3px solid transparent;border-radius:16px;padding:16px 18px;font-size:16.5px;font-weight:600;display:flex;gap:12px;align-items:center}
+[dir="rtl"] .opt{text-align:right}
+.opt .letter{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#eef3ec;display:grid;place-items:center;font-weight:900}
+.opt.correct{border-color:#22c55e;background:#dcfce7}
+.opt.wrong{border-color:#ef4444;background:#fee2e2}
+.opt:disabled{opacity:1;cursor:default}
+.feedback{margin-top:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:16px;display:none}
+.feedback.show{display:block}
+.score-big{font-family:"Cormorant Garamond",serif;font-size:84px;line-height:1;color:var(--gold2);text-align:center}
+footer.site{padding:36px 0 54px;background:var(--emerald);color:#cfe0da}
+footer.site a{color:var(--gold2)}
+.callout{border-radius:22px;padding:26px;background:linear-gradient(135deg,#8b2635,#5f1622);color:#fff}
+.callout h3{font-size:34px;color:#ffd9de}
+body.ur .callout h3{font-size:25px}
+.small{font-size:13.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="navin">
+    <div class="logo"><div class="logo-mark">۞</div><span><span data-i18n="logo_title">Know Your Enemy</span><br><small style="text-transform:none;letter-spacing:0;opacity:.75;font-weight:500" data-i18n="logo_sub">Qur'an • Bukhari • Muslim only</small></span></div>
+    <div class="navlinks">
+      <a href="#story" data-i18n="nav_story">His Story</a><a href="#warnings" data-i18n="nav_warn">Allah Warns Us</a><a href="#tactics" data-i18n="nav_tactics">His Tactics</a><a href="#limits" data-i18n="nav_limits">His Limits</a><a href="#shield" data-i18n="nav_shield">Your Shield</a><a href="#hadith" data-i18n="nav_hadith">Hadith</a><a class="quizlink" href="#quiz" data-i18n="nav_quiz">Take the 20-Question Quiz →</a>
+      <div class="lang-toggle" role="group" aria-label="Language / زبان">
+        <button id="langEn" class="active" onclick="setLang('en')">EN</button>
+        <button id="langUr" class="ur-btn" onclick="setLang('ur')">اردو</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <div class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>
+      <span class="pill" data-i18n="hero_pill">✦ Every fact on this page is from the Qur'an or Sahih al-Bukhari &amp; Sahih Muslim — with references</span>
+      <h1 data-i18n="hero_h1">Satan is not a myth.<br><em>He is your declared enemy.</em></h1>
+      <p class="lead" data-i18n="hero_lead">Allah did not leave us guessing about Iblis. He told us who he is, why he fell, what he vowed to do, how he attacks, where his power ends — and exactly how to defeat him. This is that story, verse by verse.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="#story" data-i18n="hero_btn1">Start the Story ↓</a>
+        <a class="btn btn-white" href="#quiz" data-i18n="hero_btn2">Jump to Quiz</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>88×</b><span data-i18n="stat1">“Shaytan” named in Qur'an*</span></div>
+        <div class="stat"><b>11×</b><span data-i18n="stat2">“Iblis” named in Qur'an*</span></div>
+        <div class="stat"><b>4</b><span data-i18n="stat3">Directions he vowed to attack from — 7:17</span></div>
+        <div class="stat"><b>20</b><span data-i18n="stat4">Quiz questions at the end</span></div>
+      </div>
+      <p style="font-size:12px;color:#9db8b0;margin-top:10px" data-i18n="hero_note">*Widely counted occurrences of the words in the Qur'anic text.</p>
+    </div>
+    <div class="hero-verse">
+      <div style="text-align:center;font-size:22px">۞</div>
+      <div class="arabic">إِنَّ ٱلشَّيْطَـٰنَ لَكُمْ عَدُوٌّۭ فَٱتَّخِذُوهُ عَدُوًّا ۚ إِنَّمَا يَدْعُوا۟ حِزْبَهُۥ لِيَكُونُوا۟ مِنْ أَصْحَـٰبِ ٱلسَّعِيرِ</div>
+      <p data-i18n="hero_verse">“Indeed, Satan is an enemy to you; so take him as an enemy. He only invites his party to be among the companions of the Blaze.”</p>
+      <div style="text-align:center"><span class="ref" data-i18n="hero_ref">Qur'an — Surah Fatir 35:6</span></div>
+      <hr style="border:none;border-top:1px dashed #ddd;margin:18px 0">
+      <p style="font-style:normal;font-size:14.5px;color:#44554f;text-align:left" data-i18n="howto"><strong>How to use this page:</strong> Tap the timeline, the 4-direction diagram and the Shield layers. Every card shows its source — check it yourself in your own Qur'an or Hadith book.</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="id_kicker">01 — Identity</div><h2 data-i18n="id_title">Who is Iblis, really?</h2><p data-i18n="id_desc">Not a fallen angel. The Qur'an corrects that idea directly — and tells us what he is made of, and why that matters.</p></div>
+    <div class="grid3">
+      <div class="card"><div class="iconbox">🔥</div><h3 data-i18n="id_c1t">From the Jinn</h3><p data-i18n="id_c1p">“...he was of the jinn and departed from the command of his Lord.” Angels never disobey — Iblis could choose, and he chose pride.</p><span class="ref light">Qur'an 18:50</span></div>
+      <div class="card"><div class="iconbox">✦</div><h3 data-i18n="id_c2t">Created from Fire</h3><p data-i18n="id_c2p">“And the jinn We created before from scorching fire.” Iblis himself said: “You created me from fire and created him [Adam] from clay.”</p><span class="ref light">Qur'an 15:27 • 38:76</span></div>
+      <div class="card"><div class="iconbox">👁</div><h3 data-i18n="id_c3t">He Sees You — You Don't See Him</h3><p data-i18n="id_c3p">“Indeed, he sees you, he and his tribe, from where you do not see them.” That is why Allah — who does see him — warns us so often.</p><span class="ref light">Qur'an 7:27</span></div>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <div class="verse-card"><div class="arabic">وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ كَانَ مِنَ ٱلْجِنِّ</div><blockquote data-i18n="id_v1q">“And [mention] when We said to the angels, ‘Prostrate to Adam,’ and they prostrated, except for Iblis. He was of the jinn and departed from the command of his Lord.”</blockquote><footer><span class="ref">Surah Al-Kahf 18:50</span><span class="small" data-i18n="id_v1n">The identity verse</span></footer></div>
+      <div class="verse-card"><div class="arabic">أَفَتَتَّخِذُونَهُۥ وَذُرِّيَّتَهُۥٓ أَوْلِيَآءَ مِن دُونِى وَهُمْ لَكُمْ عَدُوٌّۢ ۚ بِئْسَ لِلظَّـٰلِمِينَ بَدَلًا</div><blockquote data-i18n="id_v2q">“Then will you take him and his descendants as allies other than Me while they are enemies to you? Wretched it is for the wrongdoers as an exchange.”</blockquote><footer><span class="ref">Surah Al-Kahf 18:50</span><span class="small" data-i18n="id_v2n">Allah asks us directly</span></footer></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="story">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="tl_kicker">02 — Interactive Diagram • Tap each stage</div><h2 data-i18n="tl_title">The Fall of Iblis — in 6 stages</h2><p data-i18n="tl_desc">This is the Qur'an's own sequence, told across several Surahs. Tap a stage to read what happened and the exact verse.</p></div>
+    <div class="timeline">
+      <div class="tl-btns" id="tlBtns"></div>
+      <div class="tl-panel" id="tlPanel" data-num="1"></div>
+    </div>
+  </div>
+</section>
+
+<section id="warnings">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="wn_kicker">03 — Allah Warns Us Again &amp; Again</div><h2 data-i18n="wn_title">“A clear enemy” — Allah's own words</h2><p data-i18n="wn_desc">Allah repeats this warning to Adam, to the Children of Israel, to the believers, and to all mankind. He never calls Satan weak or imaginary — He calls him ‘aduwwun mubin: a clear, open enemy.</p></div>
+    <div class="grid3">
+      <div class="verse-card"><blockquote data-i18n="w1">“O mankind, eat from whatever is on earth [that is] lawful and good and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.”</blockquote><footer><span class="ref">2:168 — Al-Baqarah</span></footer></div>
+      <div class="verse-card"><blockquote data-i18n="w2">“O you who have believed, enter into Islam completely [and perfectly] and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.”</blockquote><footer><span class="ref">2:208 — Al-Baqarah</span></footer></div>
+      <div class="verse-card"><blockquote data-i18n="w3">“O children of Adam, let not Satan tempt you as he removed your parents out of Paradise...”</blockquote><footer><span class="ref">7:27 — Al-A'raf</span></footer></div>
+      <div class="verse-card"><blockquote data-i18n="w4">Yaqub (Jacob) said to Yusuf (Joseph): “...Indeed Satan is, to man, a clear enemy.”</blockquote><footer><span class="ref">12:5 — Yusuf</span></footer></div>
+      <div class="verse-card"><blockquote data-i18n="w5">“Did I not enjoin upon you, O children of Adam, that you not worship Satan — [for] indeed, he is to you a clear enemy — and that you worship [only] Me? This is a straight path.”</blockquote><footer><span class="ref">36:60–61 — Ya-Sin</span></footer></div>
+      <div class="verse-card"><blockquote data-i18n="w6">“...and do not follow Satan. Indeed, he is to you a clear enemy.” — Allah's warning about disputing guidance.</blockquote><footer><span class="ref">43:62 — Az-Zukhruf</span></footer></div>
+    </div>
+    <div class="callout" style="margin-top:18px"><h3 data-i18n="call_t">He deceived our parents first.</h3><p style="color:#ffe3e7;max-width:760px" data-i18n="call_p">“So we said: O Adam, indeed this is an enemy to you and to your wife. Then let him not remove you from Paradise so you would suffer.” — Yet Satan whispered, the tree was approached, and their covering was removed. The same whisper is used on us today.</p><span class="ref gold">Qur'an 20:117 • 7:20–22 • 20:120</span></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="cp_kicker">04 — Interactive Diagram • His Battle Plan</div><h2 data-i18n="cp_title">He vowed to attack from every side</h2><p data-i18n="cp_desc">When he was granted respite until the Day of Resurrection, Iblis announced his strategy out loud. Tap each direction.</p></div>
+    <div class="compass-wrap">
+      <div class="compass" id="compass">
+        <button class="dir-btn dir-front" data-dir="0" data-i18n="dir_f">⬆ FRONT</button>
+        <button class="dir-btn dir-back" data-dir="1" data-i18n="dir_b">⬇ BEHIND</button>
+        <button class="dir-btn dir-right" data-dir="2" data-i18n="dir_r">➡ RIGHT</button>
+        <button class="dir-btn dir-left" data-dir="3" data-i18n="dir_l">⬅ LEFT</button>
+        <div class="center"><div><div style="font-size:22px">۞</div><b data-i18n="you">YOU</b><span style="font-size:12px;display:block;opacity:.85" data-i18n="yousub">the son of Adam</span></div></div>
+      </div>
+      <div class="dir-info" id="dirInfo"></div>
+    </div>
+    <div class="verse-card" style="margin-top:18px"><div class="arabic">ثُمَّ لَـَٔاتِيَنَّهُم مِّنۢ بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ أَيْمَـٰنِهِمْ وَعَن شَمَآئِلِهِمْ ۖ وَلَا تَجِدُ أَكْثَرَهُمْ شَـٰكِرِينَ</div><blockquote data-i18n="cp_vq">“Then I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful [to You].”</blockquote><footer><span class="ref" data-i18n="cp_vr">Surah Al-A'raf 7:17 — Iblis speaking</span><span class="small" data-i18n="cp_note">Notice: he did not say “from above” — the direction of Allah's mercy and sincere du'a.</span></footer></div>
+  </div>
+</section>
+
+<section id="tactics">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="tc_kicker">05 — Interactive • His Weapons</div><h2 data-i18n="tc_title">How he actually attacks</h2><p data-i18n="tc_desc">No pitchfork. No possession movie scenes. The Qur'an describes a precise psychological and spiritual warfare. Select a weapon:</p></div>
+    <div class="tabs" id="tacticTabs"></div>
+    <div class="tactic-panel" id="tacticPanel"></div>
+  </div>
+</section>
+
+<section class="alt" id="limits">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="lm_kicker">06 — The Good News Allah Gave Us</div><h2 data-i18n="lm_title">His power has a hard limit</h2><p data-i18n="lm_desc">Satan can invite, whisper and decorate — he cannot force. Allah says this repeatedly, so no believer should ever feel helpless.</p></div>
+    <div class="grid3">
+      <div class="card"><div class="iconbox">🛡️</div><h3 data-i18n="lm_c1t">No authority over believers</h3><p data-i18n="lm_c1p">“Indeed, there is for him no authority over those who have believed and rely upon their Lord.”</p><span class="ref light">Qur'an 16:99</span></div>
+      <div class="card"><div class="iconbox">⚖️</div><h3 data-i18n="lm_c2t">Only over those who take him as ally</h3><p data-i18n="lm_c2p">“His authority is only over those who take him as an ally and those who through him associate others with Allah.”</p><span class="ref light">Qur'an 16:100</span></div>
+      <div class="card"><div class="iconbox">🔊</div><h3 data-i18n="lm_c3t">He can only “call”</h3><p data-i18n="lm_c3p">“...incite whoever you can among them with your voice...” — a voice, a call, an invitation. The choice to follow remains ours.</p><span class="ref light">Qur'an 17:64</span></div>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <div class="verse-card"><blockquote data-i18n="lm_v1">Allah said: “Indeed, My servants — no authority will you have over them, except those who follow you of the deviators.”</blockquote><footer><span class="ref">15:42 — Al-Hijr</span></footer></div>
+      <div class="verse-card"><blockquote data-i18n="lm_v2">Iblis himself admitted: “Except Your chosen servants among them.” Even he knows sincere worshippers are beyond his reach.</blockquote><footer><span class="ref">15:39–40 • 38:82–83</span></footer></div>
+    </div>
+    <div class="card" style="margin-top:18px;background:#1a1114;color:#fff;border:none">
+      <div class="kicker" style="color:#ff9aaa" data-i18n="fin_kicker">The Final Betrayal — Surah Ibrahim 14:22</div>
+      <h3 style="font-size:34px;color:#fff;margin:10px 0" data-i18n="fin_title">On Judgment Day, he will disown his own followers</h3>
+      <blockquote style="font-size:19px;font-style:italic;color:#ffd9de;margin:0" data-i18n="fin_q">“Indeed, Allah promised you the promise of truth. And I promised you, but I betrayed you. But I had no authority over you except that I invited you, and you responded to me. So do not blame me; but blame yourselves... Indeed, the wrongdoers will have a painful punishment.”</blockquote>
+      <p style="color:#c9a0a8" data-i18n="fin_p">That is the end of every whisper: he walks away. Remember this speech next time a temptation feels powerful — its author has already confessed it was only an invitation.</p>
+      <span class="ref gold" data-i18n="fin_ref">Qur'an 14:22 — Satan's own speech on the Day of Judgment</span>
+    </div>
+  </div>
+</section>
+
+<section id="shield">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="sh_kicker">07 — Interactive Shield • Tap each layer</div><h2 data-i18n="sh_title">Your shield — given by Allah &amp; His Messenger ﷺ</h2><p data-i18n="sh_desc">Every layer below is from the Qur'an or Sahih al-Bukhari / Sahih Muslim. Tap a layer to see how it protects you.</p></div>
+    <div class="shield-grid" id="shieldGrid"></div>
+    <div class="shield-detail" id="shieldDetail"></div>
+  </div>
+</section>
+
+<section class="alt" id="hadith">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="ha_kicker">08 — Only Bukhari &amp; Muslim</div><h2 data-i18n="ha_title">What the Prophet ﷺ told us about Satan</h2><p data-i18n="ha_desc">No weak narrations, no stories from elsewhere. Every hadith below is in Sahih al-Bukhari, Sahih Muslim, or both — with its number so you can verify it.</p></div>
+    <div class="grid2" id="hadithGrid"></div>
+    <div class="source-note" style="margin-top:18px" data-i18n="source_note"><strong>Source promise of this page:</strong> Qur'an verses are quoted with Surah &amp; verse numbers (translation follows Sahih International). Hadith are <em>only</em> from Sahih al-Bukhari and Sahih Muslim, numbered as on sunnah.com. Nothing else has been used as religious evidence.</div>
+  </div>
+</section>
+
+<section id="quiz" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker" data-i18n="qz_kicker">09 — Test Yourself</div><h2 data-i18n="qz_title">The 20-Question Quiz</h2><p data-i18n="qz_desc">Every answer comes from the verses and hadith above. You get the reference after each question — so even a wrong answer teaches you.</p></div>
+    <div class="quizbox"><div class="quiz-inner" id="quizInner"></div></div>
+    <p class="small" style="margin-top:14px;text-align:center" data-i18n="qz_note">Score is shown only in this session — nothing is saved or sent anywhere. Retake as many times as you like.</p>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap">
+      <div><div style="font-family:'Cormorant Garamond',serif;font-size:28px;color:#fff" data-i18n="foot_verse">“And say: My Lord, I seek refuge in You from the incitements of the devils, and I seek refuge in You, my Lord, lest they be present with me.”</div><span class="ref gold" style="margin-top:10px">Qur'an 23:97–98</span></div>
+      <div style="max-width:340px"><strong style="color:#fff" data-i18n="foot_t">Sources used — and nothing else</strong><p style="font-size:14px" data-i18n="foot_p">The Holy Qur'an • Sahih al-Bukhari • Sahih Muslim. Verify any quote at quran.com and sunnah.com using the references on each card.</p></div>
+    </div>
+  </div>
+</footer>
+<script>
+var LANG='en';
+var STR={
+en:{logo_title:"Know Your Enemy",logo_sub:"Qur'an • Bukhari • Muslim only",nav_story:"His Story",nav_warn:"Allah Warns Us",nav_tactics:"His Tactics",nav_limits:"His Limits",nav_shield:"Your Shield",nav_hadith:"Hadith",nav_quiz:"Take the 20-Question Quiz →",hero_pill:"✦ Every fact on this page is from the Qur'an or Sahih al-Bukhari & Sahih Muslim — with references",hero_h1:"Satan is not a myth.<br><em>He is your declared enemy.</em>",hero_lead:"Allah did not leave us guessing about Iblis. He told us who he is, why he fell, what he vowed to do, how he attacks, where his power ends — and exactly how to defeat him. This is that story, verse by verse.",hero_btn1:"Start the Story ↓",hero_btn2:"Jump to Quiz",stat1:"“Shaytan” named in Qur'an*",stat2:"“Iblis” named in Qur'an*",stat3:"Directions he vowed to attack from — 7:17",stat4:"Quiz questions at the end",hero_note:"*Widely counted occurrences of the words in the Qur'anic text.",hero_verse:"“Indeed, Satan is an enemy to you; so take him as an enemy. He only invites his party to be among the companions of the Blaze.”",hero_ref:"Qur'an — Surah Fatir 35:6",howto:"<strong>How to use this page:</strong> Tap the timeline, the 4-direction diagram and the Shield layers. Every card shows its source — check it yourself in your own Qur'an or Hadith book.",id_kicker:"01 — Identity",id_title:"Who is Iblis, really?",id_desc:"Not a fallen angel. The Qur'an corrects that idea directly — and tells us what he is made of, and why that matters.",id_c1t:"From the Jinn",id_c1p:"“...he was of the jinn and departed from the command of his Lord.” Angels never disobey — Iblis could choose, and he chose pride.",id_c2t:"Created from Fire",id_c2p:"“And the jinn We created before from scorching fire.” Iblis himself said: “You created me from fire and created him [Adam] from clay.”",id_c3t:"He Sees You — You Don't See Him",id_c3p:"“Indeed, he sees you, he and his tribe, from where you do not see them.” That is why Allah — who does see him — warns us so often.",id_v1q:"“And [mention] when We said to the angels, ‘Prostrate to Adam,’ and they prostrated, except for Iblis. He was of the jinn and departed from the command of his Lord.”",id_v1n:"The identity verse",id_v2q:"“Then will you take him and his descendants as allies other than Me while they are enemies to you? Wretched it is for the wrongdoers as an exchange.”",id_v2n:"Allah asks us directly",tl_kicker:"02 — Interactive Diagram • Tap each stage",tl_title:"The Fall of Iblis — in 6 stages",tl_desc:"This is the Qur'an's own sequence, told across several Surahs. Tap a stage to read what happened and the exact verse.",wn_kicker:"03 — Allah Warns Us Again & Again",wn_title:"“A clear enemy” — Allah's own words",wn_desc:"Allah repeats this warning to Adam, to the Children of Israel, to the believers, and to all mankind. He never calls Satan weak or imaginary — He calls him ‘aduwwun mubin: a clear, open enemy.",w1:"“O mankind, eat from whatever is on earth [that is] lawful and good and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.”",w2:"“O you who have believed, enter into Islam completely [and perfectly] and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.”",w3:"“O children of Adam, let not Satan tempt you as he removed your parents out of Paradise...”",w4:"Yaqub (Jacob) said to Yusuf (Joseph): “...Indeed Satan is, to man, a clear enemy.”",w5:"“Did I not enjoin upon you, O children of Adam, that you not worship Satan — [for] indeed, he is to you a clear enemy — and that you worship [only] Me? This is a straight path.”",w6:"“...and do not follow Satan. Indeed, he is to you a clear enemy.” — Allah's warning about disputing guidance.",call_t:"He deceived our parents first.",call_p:"“So we said: O Adam, indeed this is an enemy to you and to your wife. Then let him not remove you from Paradise so you would suffer.” — Yet Satan whispered, the tree was approached, and their covering was removed. The same whisper is used on us today.",cp_kicker:"04 — Interactive Diagram • His Battle Plan",cp_title:"He vowed to attack from every side",cp_desc:"When he was granted respite until the Day of Resurrection, Iblis announced his strategy out loud. Tap each direction.",dir_f:"⬆ FRONT",dir_b:"⬇ BEHIND",dir_r:"➡ RIGHT",dir_l:"⬅ LEFT",you:"YOU",yousub:"the son of Adam",cp_vq:"“Then I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful [to You].”",cp_vr:"Surah Al-A'raf 7:17 — Iblis speaking",cp_note:"Notice: he did not say “from above” — the direction of Allah's mercy and sincere du'a.",tc_kicker:"05 — Interactive • His Weapons",tc_title:"How he actually attacks",tc_desc:"No pitchfork. No possession movie scenes. The Qur'an describes a precise psychological and spiritual warfare. Select a weapon:",lm_kicker:"06 — The Good News Allah Gave Us",lm_title:"His power has a hard limit",lm_desc:"Satan can invite, whisper and decorate — he cannot force. Allah says this repeatedly, so no believer should ever feel helpless.",lm_c1t:"No authority over believers",lm_c1p:"“Indeed, there is for him no authority over those who have believed and rely upon their Lord.”",lm_c2t:"Only over those who take him as ally",lm_c2p:"“His authority is only over those who take him as an ally and those who through him associate others with Allah.”",lm_c3t:"He can only “call”",lm_c3p:"“...incite whoever you can among them with your voice...” — a voice, a call, an invitation. The choice to follow remains ours.",lm_v1:"Allah said: “Indeed, My servants — no authority will you have over them, except those who follow you of the deviators.”",lm_v2:"Iblis himself admitted: “Except Your chosen servants among them.” Even he knows sincere worshippers are beyond his reach.",fin_kicker:"The Final Betrayal — Surah Ibrahim 14:22",fin_title:"On Judgment Day, he will disown his own followers",fin_q:"“Indeed, Allah promised you the promise of truth. And I promised you, but I betrayed you. But I had no authority over you except that I invited you, and you responded to me. So do not blame me; but blame yourselves... Indeed, the wrongdoers will have a painful punishment.”",fin_p:"That is the end of every whisper: he walks away. Remember this speech next time a temptation feels powerful — its author has already confessed it was only an invitation.",fin_ref:"Qur'an 14:22 — Satan's own speech on the Day of Judgment",sh_kicker:"07 — Interactive Shield • Tap each layer",sh_title:"Your shield — given by Allah & His Messenger ﷺ",sh_desc:"Every layer below is from the Qur'an or Sahih al-Bukhari / Sahih Muslim. Tap a layer to see how it protects you.",ha_kicker:"08 — Only Bukhari & Muslim",ha_title:"What the Prophet ﷺ told us about Satan",ha_desc:"No weak narrations, no stories from elsewhere. Every hadith below is in Sahih al-Bukhari, Sahih Muslim, or both — with its number so you can verify it.",source_note:"<strong>Source promise of this page:</strong> Qur'an verses are quoted with Surah & verse numbers (translation follows Sahih International). Hadith are <em>only</em> from Sahih al-Bukhari and Sahih Muslim, numbered as on sunnah.com. Nothing else has been used as religious evidence.",qz_kicker:"09 — Test Yourself",qz_title:"The 20-Question Quiz",qz_desc:"Every answer comes from the verses and hadith above. You get the reference after each question — so even a wrong answer teaches you.",qz_note:"Score is shown only in this session — nothing is saved or sent anywhere. Retake as many times as you like.",foot_verse:"“And say: My Lord, I seek refuge in You from the incitements of the devils, and I seek refuge in You, my Lord, lest they be present with me.”",foot_t:"Sources used — and nothing else",foot_p:"The Holy Qur'an • Sahih al-Bukhari • Sahih Muslim. Verify any quote at quran.com and sunnah.com using the references on each card.",whisper:"SATAN WHISPERS",recognise:"Recognise the voice? That recognition itself is protection.",q_of:"Question {n} of 20",score:"Score: {n}",correct:"✓ Correct — well done.",wrong:"✗ Not quite — the correct answer is highlighted.",next:"Next Question →",result:"See My Result →",complete:"Quiz Complete",answered:"20 / 20 answered",retake:"↻ Retake Quiz",review:"Review Your Shield",msg1:"Outstanding — you truly know your enemy and, more importantly, you know Allah's protection. Share this knowledge.",msg2:"Excellent — you have a strong grasp. Re-read the Shield section to lock in the rest.",msg3:"Good start — the enemy's plan is becoming clear. Review the Tactics and Limits sections, then try again.",msg4:"Keep going — this is exactly why Allah warned us so often. Scroll back through the story and retake the quiz — every review is protection."},
+ur:{logo_title:"اپنے دشمن کو پہچانو",logo_sub:"صرف قرآن • بخاری • مسلم",nav_story:"اس کی کہانی",nav_warn:"اللہ کی تنبیہات",nav_tactics:"اس کے حربے",nav_limits:"اس کی حدود",nav_shield:"آپ کی ڈھال",nav_hadith:"احادیث",nav_quiz:"20 سوالات کا کوئز دیں ←",hero_pill:"✦ اس صفحے کی ہر بات قرآن یا صحیح بخاری و صحیح مسلم سے ہے — حوالے کے ساتھ",hero_h1:"شیطان کوئی افسانہ نہیں۔<br><em>وہ آپ کا کھلا دشمن ہے۔</em>",hero_lead:"اللہ نے ابلیس کے بارے میں ہمیں اندھیرے میں نہیں رکھا۔ اس نے بتایا کہ وہ کون ہے، وہ کیوں گرا، اس نے کیا قسم کھائی، وہ کیسے حملہ کرتا ہے، اس کی طاقت کہاں ختم ہوتی ہے — اور اسے ہرانے کا طریقہ کیا ہے۔ یہی وہ کہانی ہے، آیت بہ آیت۔",hero_btn1:"کہانی شروع کریں ↓",hero_btn2:"براہِ راست کوئز پر جائیں",stat1:"قرآن میں ’شیطان‘ کا ذکر*",stat2:"قرآن میں ’ابلیس‘ کا ذکر*",stat3:"حملے کی سمتیں جن کی اس نے قسم کھائی — 7:17",stat4:"آخر میں کوئز کے سوالات",hero_note:"*قرآنی متن میں ان الفاظ کی وسیع پیمانے پر گنی گئی تعداد۔",hero_verse:"’’بے شک شیطان تمہارا دشمن ہے، پس تم بھی اسے دشمن ہی سمجھو۔ وہ تو اپنے گروہ کو صرف اس لیے بلاتا ہے کہ وہ جہنم والوں میں شامل ہو جائیں۔‘‘",hero_ref:"قرآن — سورۃ فاطر 35:6",howto:"<strong>اس صفحے کو کیسے استعمال کریں:</strong> ٹائم لائن، چار سمتوں والے نقشے اور ڈھال کی تہوں کو چھوئیں۔ ہر کارڈ پر اس کا ماخذ درج ہے — اپنے قرآن یا حدیث کی کتاب میں خود تصدیق کریں۔",id_kicker:"01 — پہچان",id_title:"ابلیس اصل میں ہے کون؟",id_desc:"وہ کوئی گرا ہوا فرشتہ نہیں۔ قرآن اس خیال کی براہِ راست تصحیح کرتا ہے — اور بتاتا ہے کہ وہ کس چیز سے بنا ہے، اور یہ بات کیوں اہم ہے۔",id_c1t:"جنات میں سے",id_c1p:"’’...وہ جنات میں سے تھا، پھر اپنے رب کے حکم سے نکل گیا۔‘‘ فرشتے کبھی نافرمانی نہیں کرتے — ابلیس کے پاس اختیار تھا، اور اس نے تکبر کو چنا۔",id_c2t:"آگ سے پیدا ہوا",id_c2p:"’’اور جنات کو ہم نے اس سے پہلے لو والی آگ سے پیدا کیا۔‘‘ ابلیس نے خود کہا: ’’تو نے مجھے آگ سے پیدا کیا اور اسے (آدم کو) مٹی سے پیدا کیا۔‘‘",id_c3t:"وہ آپ کو دیکھتا ہے — آپ اسے نہیں دیکھتے",id_c3p:"’’بے شک وہ اور اس کا قبیلہ تمہیں وہاں سے دیکھتے ہیں جہاں سے تم انہیں نہیں دیکھتے۔‘‘ اسی لیے اللہ — جو اسے دیکھتا ہے — ہمیں بار بار خبردار کرتا ہے۔",id_v1q:"’’اور جب ہم نے فرشتوں سے کہا کہ آدم کو سجدہ کرو تو سب نے سجدہ کیا سوائے ابلیس کے۔ وہ جنات میں سے تھا اور اپنے رب کے حکم سے نکل گیا۔‘‘",id_v1n:"پہچان والی آیت",id_v2q:"’’کیا تم پھر بھی مجھے چھوڑ کر اسے اور اس کی اولاد کو اپنا دوست بناؤ گے، حالانکہ وہ تمہارے دشمن ہیں؟ ظالموں کے لیے یہ بہت برا بدل ہے۔‘‘",id_v2n:"اللہ ہم سے براہِ راست سوال کرتا ہے",tl_kicker:"02 — انٹرایکٹو نقشہ • ہر مرحلے کو چھوئیں",tl_title:"ابلیس کا زوال — 6 مراحل میں",tl_desc:"یہ قرآن کی اپنی ترتیب ہے، جو کئی سورتوں میں بیان ہوئی ہے۔ کسی مرحلے کو چھو کر پڑھیں کہ کیا ہوا اور اس کی اصل آیت کیا ہے۔",wn_kicker:"03 — اللہ بار بار خبردار کرتا ہے",wn_title:"’’کھلا دشمن‘‘ — اللہ کے اپنے الفاظ",wn_desc:"اللہ یہ تنبیہ آدم، بنی اسرائیل، اہلِ ایمان اور تمام انسانوں سے بار بار فرماتا ہے۔ وہ شیطان کو کبھی کمزور یا خیالی نہیں کہتا — وہ اسے ’عدو مبین‘ یعنی کھلا اور واضح دشمن کہتا ہے۔",w1:"’’اے لوگو! زمین میں جو حلال اور پاکیزہ ہے اسے کھاؤ اور شیطان کے قدموں کی پیروی نہ کرو۔ بے شک وہ تمہارا کھلا دشمن ہے۔‘‘",w2:"’’اے ایمان والو! اسلام میں پورے کے پورے داخل ہو جاؤ اور شیطان کے قدموں کی پیروی نہ کرو۔ بے شک وہ تمہارا کھلا دشمن ہے۔‘‘",w3:"’’اے اولادِ آدم! شیطان تمہیں فتنے میں نہ ڈال دے جیسا کہ اس نے تمہارے ماں باپ کو جنت سے نکلوا دیا...‘‘",w4:"یعقوب علیہ السلام نے یوسف علیہ السلام سے کہا: ’’...بے شک شیطان انسان کا کھلا دشمن ہے۔‘‘",w5:"’’کیا میں نے تم سے عہد نہ لیا تھا اے اولادِ آدم کہ شیطان کی عبادت نہ کرنا — بے شک وہ تمہارا کھلا دشمن ہے — اور یہ کہ صرف میری عبادت کرنا؟ یہی سیدھا راستہ ہے۔‘‘",w6:"’’...اور شیطان کی پیروی نہ کرو۔ بے شک وہ تمہارا کھلا دشمن ہے۔‘‘ — ہدایت کے بارے میں جھگڑے پر اللہ کی تنبیہ۔",call_t:"اس نے سب سے پہلے ہمارے ماں باپ کو دھوکا دیا۔",call_p:"’’پس ہم نے کہا: اے آدم! بے شک یہ تمہارا اور تمہاری بیوی کا دشمن ہے، پس یہ تمہیں جنت سے نہ نکلوا دے کہ تم مشقت میں پڑ جاؤ۔‘‘ — پھر بھی شیطان نے وسوسہ ڈالا، درخت کے قریب جایا گیا اور ان کا لباس اتر گیا۔ آج ہم پر بھی وہی وسوسہ استعمال ہوتا ہے۔",cp_kicker:"04 — انٹرایکٹو نقشہ • اس کا جنگی منصوبہ",cp_title:"اس نے ہر طرف سے حملے کی قسم کھائی",cp_desc:"جب اسے قیامت کے دن تک مہلت مل گئی تو ابلیس نے اپنی چال کھلے لفظوں میں بتا دی۔ ہر سمت کو چھوئیں۔",dir_f:"⬆ سامنے",dir_b:"⬇ پیچھے",dir_r:"➡ دائیں",dir_l:"⬅ بائیں",you:"آپ",yousub:"فرزندِ آدم",cp_vq:"’’پھر میں ان کے پاس ان کے سامنے سے اور ان کے پیچھے سے اور ان کے دائیں سے اور ان کے بائیں سے آؤں گا، اور تو ان میں سے اکثر کو شکر گزار نہیں پائے گا۔‘‘",cp_vr:"سورۃ الاعراف 7:17 — ابلیس کی گفتگو",cp_note:"غور کریں: اس نے ’اوپر سے‘ نہیں کہا — وہ سمت اللہ کی رحمت اور سچی دعا کی ہے۔",tc_kicker:"05 — انٹرایکٹو • اس کے ہتھیار",tc_title:"وہ اصل میں حملہ کیسے کرتا ہے",tc_desc:"نہ ترشول، نہ فلموں والے جن بھوت کے مناظر۔ قرآن ایک دقیق نفسیاتی اور روحانی جنگ بیان کرتا ہے۔ ایک ہتھیار منتخب کریں:",lm_kicker:"06 — اللہ کی دی ہوئی خوشخبری",lm_title:"اس کی طاقت کی ایک سخت حد ہے",lm_desc:"شیطان دعوت دے سکتا ہے، وسوسہ ڈال سکتا ہے اور گناہ کو سجا سکتا ہے — وہ مجبور نہیں کر سکتا۔ اللہ یہ بات بار بار فرماتا ہے، تاکہ کوئی مومن خود کو کبھی بے بس نہ سمجھے۔",lm_c1t:"اہلِ ایمان پر اس کا کوئی زور نہیں",lm_c1p:"’’بے شک اس کا ان لوگوں پر کوئی زور نہیں جو ایمان لائے اور اپنے رب پر بھروسا رکھتے ہیں۔‘‘",lm_c2t:"زور صرف ان پر جو اسے دوست بنائیں",lm_c2p:"’’اس کا زور صرف ان پر ہے جو اسے دوست بناتے ہیں اور جو اس کے سبب اللہ کے ساتھ شریک ٹھہراتے ہیں۔‘‘",lm_c3t:"وہ صرف ’پکار‘ سکتا ہے",lm_c3p:"’’...اپنی آواز سے ان میں سے جسے بہکا سکے بہکا لے...‘‘ — ایک آواز، ایک پکار، ایک دعوت۔ اس پر چلنے کا فیصلہ ہمارا رہتا ہے۔",lm_v1:"اللہ نے فرمایا: ’’بے شک میرے بندوں پر تجھے کوئی زور نہیں ہوگا، سوائے ان گمراہوں کے جو تیری پیروی کریں۔‘‘",lm_v2:"ابلیس نے خود اعتراف کیا: ’’سوائے تیرے چنے ہوئے بندوں کے۔‘‘ وہ خود جانتا ہے کہ مخلص عبادت گزار اس کی پہنچ سے باہر ہیں۔",fin_kicker:"آخری غداری — سورۃ ابراہیم 14:22",fin_title:"قیامت کے دن وہ اپنے پیروکاروں سے لاتعلق ہو جائے گا",fin_q:"’’بے شک اللہ نے تم سے سچا وعدہ کیا تھا۔ اور میں نے تم سے وعدہ کیا مگر میں نے تم سے خلاف ورزی کی۔ اور مجھے تم پر کوئی زور نہ تھا سوائے اس کے کہ میں نے تمہیں بلایا اور تم نے میری بات مان لی۔ پس مجھے ملامت نہ کرو، بلکہ خود کو ملامت کرو... بے شک ظالموں کے لیے دردناک عذاب ہے۔‘‘",fin_p:"ہر وسوسے کا یہی انجام ہے: وہ الگ ہو جاتا ہے۔ اگلی بار جب کوئی آزمائش طاقتور لگے تو اس تقریر کو یاد کریں — اس کے کہنے والے نے خود اعتراف کر لیا ہے کہ وہ صرف ایک دعوت تھی۔",fin_ref:"قرآن 14:22 — قیامت کے دن شیطان کی اپنی تقریر",sh_kicker:"07 — انٹرایکٹو ڈھال • ہر تہہ کو چھوئیں",sh_title:"آپ کی ڈھال — اللہ اور اس کے رسول ﷺ کی عطا کردہ",sh_desc:"نیچے کی ہر تہہ قرآن یا صحیح بخاری / صحیح مسلم سے ہے۔ کسی تہہ کو چھو کر دیکھیں کہ وہ آپ کی حفاظت کیسے کرتی ہے۔",ha_kicker:"08 — صرف بخاری و مسلم",ha_title:"نبی ﷺ نے شیطان کے بارے میں ہمیں کیا بتایا",ha_desc:"کوئی ضعیف روایت نہیں، کہیں اور کی کہانیاں نہیں۔ نیچے کی ہر حدیث صحیح بخاری، صحیح مسلم یا دونوں میں ہے — نمبر کے ساتھ، تاکہ آپ تصدیق کر سکیں۔",source_note:"<strong>اس صفحے کا ماخذی وعدہ:</strong> قرآنی آیات سورہ اور آیت نمبر کے ساتھ درج ہیں۔ احادیث <em>صرف</em> صحیح بخاری اور صحیح مسلم سے ہیں، sunnah.com کے نمبروں کے مطابق۔ دینی دلیل کے طور پر اس کے سوا کچھ استعمال نہیں کیا گیا۔",qz_kicker:"09 — خود کو آزمائیں",qz_title:"20 سوالات کا کوئز",qz_desc:"ہر جواب اوپر کی آیات اور احادیث سے ہے۔ ہر سوال کے بعد حوالہ ملتا ہے — اس لیے غلط جواب بھی آپ کو سکھاتا ہے۔",qz_note:"نمبر صرف اسی سیشن میں دکھائے جاتے ہیں — کچھ محفوظ یا کہیں بھیجا نہیں جاتا۔ جتنی بار چاہیں دوبارہ دیں۔",foot_verse:"’’اور کہو: اے میرے رب! میں شیطانوں کے وسوسوں سے تیری پناہ مانگتا ہوں، اور اے میرے رب! میں تیری پناہ مانگتا ہوں کہ وہ میرے پاس آئیں۔‘‘",foot_t:"استعمال شدہ ماخذ — اور اس کے سوا کچھ نہیں",foot_p:"قرآن مجید • صحیح بخاری • صحیح مسلم۔ ہر کارڈ کے حوالے سے quran.com اور sunnah.com پر کسی بھی قول کی تصدیق کریں۔",whisper:"شیطان وسوسہ ڈالتا ہے",recognise:"آواز پہچان لی؟ یہی پہچان خود حفاظت ہے۔",q_of:"سوال {n} از 20",score:"نمبر: {n}",correct:"✓ درست — بہت خوب۔",wrong:"✗ درست نہیں — صحیح جواب نمایاں کر دیا گیا ہے۔",next:"اگلا سوال ←",result:"میرا نتیجہ دیکھیں ←",complete:"کوئز مکمل",answered:"20 از 20 جوابات مکمل",retake:"↻ کوئز دوبارہ دیں",review:"اپنی ڈھال کا جائزہ لیں",msg1:"شاندار — آپ واقعی اپنے دشمن کو جانتے ہیں اور اس سے بڑھ کر اللہ کی حفاظت کو جانتے ہیں۔ یہ علم دوسروں تک پہنچائیں۔",msg2:"بہترین — آپ کی گرفت مضبوط ہے۔ باقی باتیں پختہ کرنے کے لیے ڈھال والا حصہ دوبارہ پڑھیں۔",msg3:"اچھی شروعات — دشمن کا منصوبہ واضح ہو رہا ہے۔ حربوں اور حدود والا حصہ دیکھ کر دوبارہ کوشش کریں۔",msg4:"جاری رکھیں — یہی وجہ ہے کہ اللہ نے ہمیں اتنی بار خبردار کیا۔ کہانی دوبارہ پڑھیں اور کوئز پھر دیں — ہر جائزہ حفاظت ہے۔"}
+};
+function S(k){return STR[LANG][k]||STR.en[k]||k}
+function applyStatic(){document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n');if(STR[LANG][k]!==undefined)el.innerHTML=STR[LANG][k]});document.title=LANG==='ur'?'اپنے دشمن کو پہچانو — قرآن و سنت میں شیطان':"Know Your Enemy — Satan in the Qur'an & Sunnah"}
+</script>
+<script>
+var timeline={
+en:[
+ {t:"1. The Command",s:"Allah commands the angels to prostrate to Adam",ar:"وَإِذْ قَالَ رَبُّكَ لِلْمَلَـٰٓئِكَةِ إِنِّى خَـٰلِقٌۢ بَشَرًا مِّن صَلْصَـٰلٍ",en:"Allah created Adam and commanded the angels to prostrate to him out of honour. All of them prostrated — except Iblis.",ref:"Qur'an 2:34 • 15:28–31 • 38:71–73"},
+ {t:"2. The Refusal",s:"“I am better than him” — pride enters",ar:"قَالَ أَنَا۠ خَيْرٌ مِّنْهُ ۖ خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",en:"Iblis refused: “I am better than him. You created me from fire and created him from clay.” The first sin recorded in this story is arrogance — comparing, boasting, and disobeying.",ref:"Qur'an 7:12 • 38:76"},
+ {t:"3. The Curse & Expulsion",s:"Allah expels him from mercy",ar:"قَالَ فَٱخْرُجْ مِنْهَا فَإِنَّكَ رَجِيمٌ وَإِنَّ عَلَيْكَ ٱللَّعْنَةَ إِلَىٰ يَوْمِ ٱلدِّينِ",en:"Allah said: “Then get out of Paradise, for indeed you are expelled. And indeed, upon you is My curse until the Day of Recompense.”",ref:"Qur'an 15:34–35 • 38:77–78"},
+ {t:"4. The Respite",s:"He asks for time — and is given it as a test for us",ar:"قَالَ رَبِّ فَأَنظِرْنِىٓ إِلَىٰ يَوْمِ يُبْعَثُونَ ۝ قَالَ فَإِنَّكَ مِنَ ٱلْمُنظَرِينَ",en:"He said: “My Lord, then reprieve me until the Day they are resurrected.” Allah granted respite until the appointed Day — our life is the test period.",ref:"Qur'an 7:14–15 • 15:36–38"},
+ {t:"5. The Vow",s:"He declares war on Adam's children",ar:"قَالَ فَبِمَآ أَغْوَيْتَنِى لَأَقْعُدَنَّ لَهُمْ صِرَٰطَكَ ٱلْمُسْتَقِيمَ",en:"“Because You have put me in error, I will surely sit in wait for them on Your straight path. Then I will come to them from before them and from behind them and on their right and on their left...”",ref:"Qur'an 7:16–17 • 17:62 • 38:82"},
+ {t:"6. The Warning to Us",s:"Allah turns to us — not to him",ar:"إِنَّ ٱلشَّيْطَـٰنَ لَكُمْ عَدُوٌّ فَٱتَّخِذُوهُ عَدُوًّا",en:"Allah did not leave us uninformed. He exposed the plan, named the enemy, set his limits, and gave us the shield — the rest of this page is that protection.",ref:"Qur'an 35:6 • 36:60 • 2:208"}],
+ur:[
+ {t:"1۔ حکم",s:"اللہ فرشتوں کو آدم کو سجدہ کرنے کا حکم دیتا ہے",ar:"وَإِذْ قَالَ رَبُّكَ لِلْمَلَـٰٓئِكَةِ إِنِّى خَـٰلِقٌۢ بَشَرًا مِّن صَلْصَـٰلٍ",en:"اللہ نے آدم کو پیدا کیا اور فرشتوں کو تعظیماً سجدہ کرنے کا حکم دیا۔ سب نے سجدہ کیا — سوائے ابلیس کے۔",ref:"Qur'an 2:34 • 15:28–31 • 38:71–73"},
+ {t:"2۔ انکار",s:"’’میں اس سے بہتر ہوں‘‘ — تکبر داخل ہوتا ہے",ar:"قَالَ أَنَا۠ خَيْرٌ مِّنْهُ ۖ خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",en:"ابلیس نے انکار کیا: ’’میں اس سے بہتر ہوں۔ تو نے مجھے آگ سے پیدا کیا اور اسے مٹی سے پیدا کیا۔‘‘ اس کہانی میں درج پہلا گناہ تکبر ہے — موازنہ، فخر اور نافرمانی۔",ref:"Qur'an 7:12 • 38:76"},
+ {t:"3۔ لعنت اور اخراج",s:"اللہ اسے رحمت سے نکال دیتا ہے",ar:"قَالَ فَٱخْرُجْ مِنْهَا فَإِنَّكَ رَجِيمٌ وَإِنَّ عَلَيْكَ ٱللَّعْنَةَ إِلَىٰ يَوْمِ ٱلدِّينِ",en:"اللہ نے فرمایا: ’’پس یہاں سے نکل جا، بے شک تو مردود ہے۔ اور بے شک تجھ پر جزا کے دن تک میری لعنت ہے۔‘‘",ref:"Qur'an 15:34–35 • 38:77–78"},
+ {t:"4۔ مہلت",s:"وہ وقت مانگتا ہے — اور ہمارے امتحان کے لیے اسے مل جاتا ہے",ar:"قَالَ رَبِّ فَأَنظِرْنِىٓ إِلَىٰ يَوْمِ يُبْعَثُونَ ۝ قَالَ فَإِنَّكَ مِنَ ٱلْمُنظَرِينَ",en:"اس نے کہا: ’’اے میرے رب! مجھے اس دن تک مہلت دے جب لوگ اٹھائے جائیں گے۔‘‘ اللہ نے مقررہ دن تک مہلت دے دی — ہماری زندگی ہی امتحان کی مدت ہے۔",ref:"Qur'an 7:14–15 • 15:36–38"},
+ {t:"5۔ قسم",s:"وہ اولادِ آدم سے جنگ کا اعلان کرتا ہے",ar:"قَالَ فَبِمَآ أَغْوَيْتَنِى لَأَقْعُدَنَّ لَهُمْ صِرَٰطَكَ ٱلْمُسْتَقِيمَ",en:"’’چونکہ تو نے مجھے گمراہ کیا، میں ضرور تیرے سیدھے راستے پر ان کے لیے گھات میں بیٹھوں گا۔ پھر میں ان کے پاس ان کے سامنے سے، پیچھے سے، دائیں سے اور بائیں سے آؤں گا...‘‘",ref:"Qur'an 7:16–17 • 17:62 • 38:82"},
+ {t:"6۔ ہمارے لیے تنبیہ",s:"اللہ اس کی طرف نہیں، ہماری طرف متوجہ ہوتا ہے",ar:"إِنَّ ٱلشَّيْطَـٰنَ لَكُمْ عَدُوٌّ فَٱتَّخِذُوهُ عَدُوًّا",en:"اللہ نے ہمیں بے خبر نہیں چھوڑا۔ اس نے منصوبہ ظاہر کیا، دشمن کا نام بتایا، اس کی حدود مقرر کیں اور ہمیں ڈھال دی — اس صفحے کا باقی حصہ وہی حفاظت ہے۔",ref:"Qur'an 35:6 • 36:60 • 2:208"}]
+};
+var curTL=0,curDir=0,curTac=0,curShield=0;
+var tlBtns=document.getElementById('tlBtns'), tlPanel=document.getElementById('tlPanel');
+function buildTL(){tlBtns.innerHTML='';timeline[LANG].forEach(function(d,i){var b=document.createElement('button');b.className='tl-btn'+(i===curTL?' active':'');b.innerHTML=d.t+'<small>'+d.s+'</small>';b.onclick=function(){curTL=i;showTL(i)};tlBtns.appendChild(b)});showTL(curTL)}
+function showTL(i){curTL=i;document.querySelectorAll('.tl-btn').forEach(function(b,j){b.classList.toggle('active',j===i)});var d=timeline[LANG][i];tlPanel.setAttribute('data-num',i+1);tlPanel.innerHTML='<div class="arabic">'+d.ar+'</div><h3>'+d.t+'</h3><p>'+d.en+'</p><span class="ref gold">'+d.ref+'</span>'}
+var dirs={
+en:[
+ {h:"From the FRONT — your future & desires",p:"He comes with ambitions, fantasies and “what you could have.” He makes the forbidden look like progress and the future look hopeless without sin.",v:"He whispered to Adam about the tree as if it offered eternity: “O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate?”",r:"Qur'an 20:120"},
+ {h:"From BEHIND — your past & the world behind you",p:"He drags you backwards: old sins, regrets, nostalgia for a sinful past, and love of this world that makes you forget the Hereafter.",v:"Allah warns he made our parents slip and removed them from Paradise — he uses the past as a weapon and a template.",r:"Qur'an 7:20–22 • 2:36"},
+ {h:"From the RIGHT — through your good deeds",p:"His subtlest attack: he enters through religion itself — showing off (riya), self-admiration after worship, extremism, or arguing about religion to create hatred.",v:"He vowed to sit on the straight path itself — not only on the road of sin.",r:"Qur'an 7:16"},
+ {h:"From the LEFT — open sins & desires",p:"The direct road: clear disobedience, lust, anger, greed — made to look small, normal, and “everyone does it.”",v:"“Satan threatens you with poverty and orders you to immorality...” — from the left, sin is presented as survival.",r:"Qur'an 2:268"}],
+ur:[
+ {h:"سامنے سے — آپ کا مستقبل اور خواہشات",p:"وہ عزائم، خیالی پلاؤ اور ’جو آپ کو مل سکتا تھا‘ لے کر آتا ہے۔ وہ حرام کو ترقی اور مستقبل کو گناہ کے بغیر مایوس کن بنا کر دکھاتا ہے۔",v:"اس نے آدم کو درخت کے بارے میں ایسے وسوسہ ڈالا جیسے وہ ابدیت دیتا ہو: ’’اے آدم! کیا میں تمہیں ابدیت کے درخت اور ایسی بادشاہت کی طرف رہنمائی کروں جو کبھی زوال پذیر نہ ہو؟‘‘",r:"Qur'an 20:120"},
+ {h:"پیچھے سے — آپ کا ماضی اور پیچھے کی دنیا",p:"وہ آپ کو پیچھے کھینچتا ہے: پرانے گناہ، پچھتاوے، گناہ بھرے ماضی کی یاد، اور دنیا کی محبت جو آخرت بھلا دیتی ہے۔",v:"اللہ خبردار کرتا ہے کہ اس نے ہمارے ماں باپ کو پھسلایا اور جنت سے نکلوایا — وہ ماضی کو ہتھیار اور نمونے کے طور پر استعمال کرتا ہے۔",r:"Qur'an 7:20–22 • 2:36"},
+ {h:"دائیں سے — آپ کی نیکیوں کے ذریعے",p:"اس کا سب سے لطیف حملہ: وہ دین ہی کے ذریعے داخل ہوتا ہے — دکھاوا (ریا)، عبادت کے بعد خود پسندی، انتہا پسندی، یا دین پر جھگڑا کر کے نفرت پیدا کرنا۔",v:"اس نے خود سیدھے راستے پر بیٹھنے کی قسم کھائی — صرف گناہ کی راہ پر نہیں۔",r:"Qur'an 7:16"},
+ {h:"بائیں سے — کھلے گناہ اور خواہشات",p:"براہِ راست راستہ: واضح نافرمانی، شہوت، غصہ، لالچ — چھوٹا، معمولی اور ’سب کرتے ہیں‘ بنا کر پیش کیا گیا۔",v:"’’شیطان تمہیں محتاجی سے ڈراتا ہے اور بے حیائی کا حکم دیتا ہے...‘‘ — بائیں طرف سے گناہ کو بقا کے طور پر پیش کیا جاتا ہے۔",r:"Qur'an 2:268"}]
+};
+var dirInfo=document.getElementById('dirInfo');
+function showDir(i){curDir=i;document.querySelectorAll('.dir-btn').forEach(function(b,j){b.classList.toggle('active',j===i)});var d=dirs[LANG][i];dirInfo.innerHTML='<h3>'+d.h+'</h3><p>'+d.p+'</p><blockquote style="font-style:italic;border-inline-start:4px solid var(--gold);padding-inline-start:14px;margin:16px 0">'+d.v+'</blockquote><span class="ref">'+d.r+'</span>'}
+document.querySelectorAll('.dir-btn').forEach(function(b){b.onclick=function(){showDir(+b.dataset.dir)}});
+var tactics={
+en:[
+ {label:"👂 Whispering — Waswasa",title:"Whispering into the chest",whisper:"“Was it really valid? Did you really wash properly? No one will know — just once...”",truth:"“...the whisperer who withdraws, who whispers into the breasts of mankind.” His whisper is withdrawn and weakened when Allah is remembered — it is a suggestion, not a command.",ref:"Qur'an 114:4–5 • 7:20"},
+ {label:"✨ Beautifying Sin",title:"Making evil look beautiful",whisper:"“It's not that bad. It's art, it's freedom, it's love, it's just business...”",truth:"Iblis said: “My Lord, because You have put me in error, I will surely make [disobedience] attractive to them on earth, and I will mislead them all.” Renaming sin is his oldest marketing.",ref:"Qur'an 15:39 • 16:63"},
+ {label:"💸 Fear of Poverty",title:"Threatening you with poverty",whisper:"“If you give charity you'll struggle. If you're honest you'll lose the deal. Hold on tight...”",truth:"“Satan threatens you with poverty and orders you to immorality, while Allah promises you forgiveness from Him and bounty.” Two promises — choose which to believe.",ref:"Qur'an 2:268"},
+ {label:"🧠 Making You Forget",title:"Making you forget Allah & your duties",whisper:"“Later. Tomorrow. You forgot — never mind, it's too late now anyway...”",truth:"“Satan has overcome them and made them forget the remembrance of Allah. Those are the party of Satan.” Forgetfulness is not neutral — it is a tactic with an author.",ref:"Qur'an 58:19 • 18:63 • 12:42"},
+ {label:"🍷 Enmity & Hatred",title:"Sowing hatred between people",whisper:"“Did you hear what he said about you? Don't forgive. Reply harder...”",truth:"“Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer.”",ref:"Qur'an 5:91 • 17:53"},
+ {label:"👣 Step by Step",title:"Never all at once — step by step",whisper:"“Just look. Just talk. Just meet. It's not the sin itself, is it...?”",truth:"Allah does not only forbid the sin — He forbids following Satan's footsteps. The first small step is part of the plan, which is why Allah warns against the steps themselves.",ref:"Qur'an 2:168 • 2:208 • 24:21"},
+ {label:"🤝 False Promises",title:"Promises he never keeps",whisper:"“You'll be happy, powerful, eternal, free — trust me...”",truth:"“And Satan will say... ‘I promised you, but I betrayed you.’” And in this world: “He promises them and arouses desire in them; but Satan does not promise them except delusion.”",ref:"Qur'an 14:22 • 4:120"}],
+ur:[
+ {label:"👂 وسوسہ — Waswasa",title:"سینے میں وسوسہ ڈالنا",whisper:"’’کیا یہ واقعی درست ہوا؟ کیا تم نے ٹھیک سے دھویا تھا؟ کسی کو پتہ نہیں چلے گا — بس ایک بار...‘‘",truth:"’’...پیچھے ہٹ جانے والا وسوسہ ڈالنے والا، جو لوگوں کے سینوں میں وسوسہ ڈالتا ہے۔‘‘ اللہ کو یاد کرنے پر اس کا وسوسہ پیچھے ہٹتا اور کمزور پڑ جاتا ہے — یہ ایک مشورہ ہے، حکم نہیں۔",ref:"Qur'an 114:4–5 • 7:20"},
+ {label:"✨ گناہ کو سجانا",title:"برائی کو خوبصورت بنا کر دکھانا",whisper:"’’یہ اتنا برا نہیں۔ یہ فن ہے، آزادی ہے، محبت ہے، بس کاروبار ہے...‘‘",truth:"ابلیس نے کہا: ’’اے میرے رب! چونکہ تو نے مجھے گمراہ کیا، میں ضرور زمین میں ان کے لیے (نافرمانی کو) مزین کروں گا اور ان سب کو گمراہ کروں گا۔‘‘ گناہ کا نام بدلنا اس کی سب سے پرانی مارکیٹنگ ہے۔",ref:"Qur'an 15:39 • 16:63"},
+ {label:"💸 محتاجی کا خوف",title:"محتاجی سے ڈرانا",whisper:"’’صدقہ دو گے تو تنگی ہوگی۔ ایماندار بنو گے تو سودا ہاتھ سے جائے گا۔ مضبوطی سے پکڑے رکھو...‘‘",truth:"’’شیطان تمہیں محتاجی سے ڈراتا ہے اور بے حیائی کا حکم دیتا ہے، جبکہ اللہ تم سے اپنی مغفرت اور فضل کا وعدہ کرتا ہے۔‘‘ دو وعدے ہیں — چن لیں کس پر یقین کرنا ہے۔",ref:"Qur'an 2:268"},
+ {label:"🧠 بھلا دینا",title:"اللہ اور فرائض کو بھلا دینا",whisper:"’’بعد میں۔ کل۔ تم بھول گئے — خیر، اب تو ویسے بھی دیر ہو گئی...‘‘",truth:"’’شیطان ان پر غالب آ گیا اور اس نے انہیں اللہ کی یاد بھلا دی۔ وہی شیطان کا گروہ ہے۔‘‘ بھولنا غیر جانبدار نہیں — یہ ایک حربہ ہے جس کا ایک موجد ہے۔",ref:"Qur'an 58:19 • 18:63 • 12:42"},
+ {label:"🍷 دشمنی اور نفرت",title:"لوگوں کے درمیان نفرت بونا",whisper:"’’سنا تم نے اس نے تمہارے بارے میں کیا کہا؟ معاف نہ کرنا۔ سخت جواب دو...‘‘",truth:"’’شیطان تو یہی چاہتا ہے کہ شراب اور جوئے کے ذریعے تمہارے درمیان دشمنی اور نفرت ڈال دے اور تمہیں اللہ کی یاد اور نماز سے روک دے۔‘‘",ref:"Qur'an 5:91 • 17:53"},
+ {label:"👣 قدم بہ قدم",title:"کبھی ایک ساتھ نہیں — قدم بہ قدم",whisper:"’’بس دیکھ لو۔ بس بات کر لو۔ بس مل لو۔ یہ خود گناہ تو نہیں ہے، ہے نا...؟‘‘",truth:"اللہ صرف گناہ سے نہیں روکتا — وہ شیطان کے قدموں کی پیروی سے روکتا ہے۔ پہلا چھوٹا قدم منصوبے کا حصہ ہے، اسی لیے اللہ قدموں ہی سے خبردار کرتا ہے۔",ref:"Qur'an 2:168 • 2:208 • 24:21"},
+ {label:"🤝 جھوٹے وعدے",title:"وعدے جو وہ کبھی پورے نہیں کرتا",whisper:"’’تم خوش، طاقتور، ہمیشہ رہنے والے، آزاد ہو جاؤ گے — مجھ پر بھروسا کرو...‘‘",truth:"’’اور شیطان کہے گا... ’میں نے تم سے وعدہ کیا مگر خلاف ورزی کی۔‘‘ اور اس دنیا میں: ’’وہ ان سے وعدے کرتا ہے اور انہیں آرزوئیں دلاتا ہے؛ مگر شیطان ان سے دھوکے کے سوا کوئی وعدہ نہیں کرتا۔‘‘",ref:"Qur'an 14:22 • 4:120"}]
+};
+var tt=document.getElementById('tacticTabs'), tp=document.getElementById('tacticPanel');
+function buildTactics(){tt.innerHTML='';tactics[LANG].forEach(function(d,i){var b=document.createElement('button');b.className='tab'+(i===curTac?' active':'');b.textContent=d.label;b.onclick=function(){curTac=i;showTactic(i)};tt.appendChild(b)});showTactic(curTac)}
+function showTactic(i){curTac=i;document.querySelectorAll('.tab').forEach(function(b,j){b.classList.toggle('active',j===i)});var d=tactics[LANG][i];tp.innerHTML='<div class="whisper"><div style="font-size:12px;letter-spacing:.15em;font-weight:800;color:#ff9aaa">'+S('whisper')+'</div><p style="font-size:20px;font-style:italic;color:#fff">'+d.whisper+'</p><p style="color:#d9a7ae;font-size:14px">'+S('recognise')+'</p></div><div class="card"><h3>'+d.title+'</h3><p>'+d.truth+'</p><span class="ref">'+d.ref+'</span></div>'}
+</script>
+<script>
+var shield={
+en:[
+ {t:"Say A'udhu Billah",d:"“And if there comes to you from Satan an evil suggestion, then seek refuge in Allah. Indeed, He is the Hearing, the Knowing.” Seeking refuge is not a formula — it is running to the One Satan himself fears.",r:"Qur'an 7:200 • 41:36 • 16:98"},
+ {t:"Begin Qur'an with Refuge",d:"“So when you recite the Qur'an, [first] seek refuge in Allah from Satan, the expelled.” Before the words that expose him, shut his door.",r:"Qur'an 16:98"},
+ {t:"Ayat al-Kursi at Night",d:"The Prophet ﷺ confirmed the words of the one who guarded the charity: whoever recites Ayat al-Kursi at night will have a protector from Allah and no devil will come near him until morning.",r:"Qur'an 2:255 • Sahih al-Bukhari 2311"},
+ {t:"Bismillah — Home, Food, Doors",d:"Say Bismillah when entering, eating and closing doors. Satan tells his followers: “You have found no lodging and no supper” where Allah's name was mentioned.",r:"Sahih Muslim 2017–2018 • Sahih al-Bukhari 3304 • Sahih Muslim 2012"},
+ {t:"The Adhan",d:"When the call to prayer is made, Satan turns and flees — and returns when it ends. The Adhan is not just an announcement; it is an expulsion.",r:"Sahih al-Bukhari 608 • Sahih Muslim 389"},
+ {t:"Dhikr & the 3 Knots",d:"Satan ties three knots at the back of your head as you sleep: “You have a long night, so sleep.” Remember Allah — one knot undone. Make wudu — second undone. Pray — third undone, and you wake energetic and happy.",r:"Sahih al-Bukhari 1142 • Sahih Muslim 776"},
+ {t:"Sincerity (Ikhlas)",d:"The one door Iblis himself said he cannot open: “Except Your chosen, sincere servants among them.” Sincerity is not a shield layer — it is the metal the shield is made of.",r:"Qur'an 15:39–40 • 38:82–83"},
+ {t:"Good Company & Knowledge",d:"He hunts the alone and the uninformed. This page exists for one reason: a believer who knows the plan cannot be ambushed by it in the same way.",r:"Qur'an 7:27 • 35:6 — “take him as an enemy”"}],
+ur:[
+ {t:"اعوذ باللہ کہیں",d:"’’اور اگر شیطان کی طرف سے کوئی وسوسہ آئے تو اللہ کی پناہ مانگو۔ بے شک وہ سننے والا، جاننے والا ہے۔‘‘ پناہ مانگنا صرف ایک فارمولا نہیں — یہ اس ذات کی طرف بھاگنا ہے جس سے شیطان خود ڈرتا ہے۔",r:"Qur'an 7:200 • 41:36 • 16:98"},
+ {t:"قرآن کی ابتدا پناہ سے کریں",d:"’’پس جب تم قرآن پڑھو تو (پہلے) مردود شیطان سے اللہ کی پناہ مانگو۔‘‘ ان کلمات سے پہلے جو اسے بے نقاب کرتے ہیں، اس کا دروازہ بند کر دیں۔",r:"Qur'an 16:98"},
+ {t:"رات کو آیت الکرسی",d:"نبی ﷺ نے صدقے کی نگرانی کرنے والے کی بات کی تصدیق فرمائی: جو رات کو آیت الکرسی پڑھے گا اس کے لیے اللہ کی طرف سے نگہبان ہوگا اور صبح تک کوئی شیطان اس کے قریب نہیں آئے گا۔",r:"Qur'an 2:255 • Sahih al-Bukhari 2311"},
+ {t:"بسم اللہ — گھر، کھانا، دروازے",d:"گھر میں داخل ہوتے، کھاتے اور دروازے بند کرتے وقت بسم اللہ کہیں۔ جہاں اللہ کا نام لیا گیا ہو وہاں شیطان اپنے ساتھیوں سے کہتا ہے: ’’تمہارے لیے نہ ٹھکانہ ہے نہ کھانا۔‘‘",r:"Sahih Muslim 2017–2018 • Sahih al-Bukhari 3304 • Sahih Muslim 2012"},
+ {t:"اذان",d:"جب نماز کے لیے اذان دی جاتی ہے تو شیطان پیٹھ پھیر کر بھاگ جاتا ہے — اور اذان ختم ہونے پر واپس آتا ہے۔ اذان صرف اعلان نہیں؛ یہ اخراج ہے۔",r:"Sahih al-Bukhari 608 • Sahih Muslim 389"},
+ {t:"ذکر اور 3 گرہیں",d:"سوتے وقت شیطان آپ کے سر کے پیچھے تین گرہیں لگاتا ہے: ’’رات لمبی ہے، سوتے رہو۔‘‘ اللہ کو یاد کریں — ایک گرہ کھل گئی۔ وضو کریں — دوسری کھل گئی۔ نماز پڑھیں — تیسری کھل گئی، اور آپ چست و خوش جاگیں گے۔",r:"Sahih al-Bukhari 1142 • Sahih Muslim 776"},
+ {t:"اخلاص",d:"وہ ایک دروازہ جسے ابلیس نے خود کہا وہ نہیں کھول سکتا: ’’سوائے تیرے چنے ہوئے مخلص بندوں کے۔‘‘ اخلاص ڈھال کی ایک تہہ نہیں — یہ وہ دھات ہے جس سے ڈھال بنی ہے۔",r:"Qur'an 15:39–40 • 38:82–83"},
+ {t:"نیک صحبت اور علم",d:"وہ تنہا اور بے خبر کو شکار کرتا ہے۔ یہ صفحہ ایک ہی وجہ سے ہے: جو مومن منصوبہ جانتا ہے اس پر اسی طرح گھات نہیں لگ سکتی۔",r:"Qur'an 7:27 • 35:6 — ’’اسے دشمن سمجھو‘‘"}]
+};
+var sg=document.getElementById('shieldGrid'), sd=document.getElementById('shieldDetail');
+function buildShield(){sg.innerHTML='';shield[LANG].forEach(function(d,i){var b=document.createElement('button');b.className='shield-btn'+(i===curShield?' active':'');b.innerHTML='<div class="n">'+(i+1)+'</div><strong>'+d.t+'</strong>';b.onclick=function(){curShield=i;showShield(i)};sg.appendChild(b)});showShield(curShield)}
+function showShield(i){curShield=i;document.querySelectorAll('.shield-btn').forEach(function(b,j){b.classList.toggle('active',j===i)});var d=shield[LANG][i];sd.innerHTML='<div class="verse-card"><h3 style="font-size:30px">'+d.t+'</h3><blockquote>'+d.d+'</blockquote><footer><span class="ref">'+d.r+'</span></footer></div>'}
+var hadiths={
+en:[
+ {q:"“Satan circulates in the human being as blood circulates in the body.”",n:"The Prophet ﷺ said this while explaining why he spoke openly with Safiyyah (may Allah be pleased with her) — so Satan could not cast suspicion into hearts.",r:"Sahih al-Bukhari 2038 • Sahih Muslim 2175"},
+ {q:"“When the call to prayer (Adhan) is made, Satan turns and flees, passing wind, so he does not hear it...”",n:"And when the Iqamah is called, he flees again. Between the calls, he returns to whisper.",r:"Sahih al-Bukhari 608 • Sahih Muslim 389"},
+ {q:"“Satan puts three knots at the back of the head of any of you if he is asleep...”",n:"On every knot he reads: ‘You have a long night, so sleep.’ Dhikr, wudu and prayer untie them one by one.",r:"Sahih al-Bukhari 1142 • Sahih Muslim 776"},
+ {q:"“Satan eats with his left hand.”",n:"The Prophet ﷺ instructed a man: “Eat with your right hand.” Eating and drinking with the right is a daily, practical separation from Satan's way.",r:"Sahih Muslim 2020"},
+ {q:"“Yawning is from Satan...”",n:"“...so if one of you yawns, let him suppress it as much as he can, for Satan laughs when one of you yawns [widely].” And Allah loves the sneeze and dislikes yawning.",r:"Sahih al-Bukhari 3289 • Sahih Muslim 2994"},
+ {q:"“Mention Allah's name, close the doors, tie the water-skins, extinguish the lamps...”",n:"“...for Satan does not open a closed door.” A nightly routine of protection taught by the Prophet ﷺ himself.",r:"Sahih al-Bukhari 3304 • Sahih Muslim 2012"},
+ {q:"“If a man enters his house and mentions Allah... Satan says [to his followers]: ‘No lodging for you and no supper.’”",n:"If he enters without mentioning Allah, Satan says: “You have found lodging.” The same at food: Bismillah decides who is at your table.",r:"Sahih Muslim 2017"},
+ {q:"“Whoever recites Ayat al-Kursi at night will not be approached by a devil until morning.”",n:"The Prophet ﷺ confirmed this statement as true — even though the one who told Abu Hurayrah was a devil: “He told you the truth, although he is a liar.”",r:"Sahih al-Bukhari 2311"}],
+ur:[
+ {q:"’’شیطان انسان میں اس طرح گردش کرتا ہے جیسے جسم میں خون گردش کرتا ہے۔‘‘",n:"نبی ﷺ نے یہ اس وقت فرمایا جب آپ ﷺ نے صفیہ رضی اللہ عنہا سے کھلے طور پر بات کرنے کی وجہ بیان کی — تاکہ شیطان دلوں میں بدگمانی نہ ڈال سکے۔",r:"Sahih al-Bukhari 2038 • Sahih Muslim 2175"},
+ {q:"’’جب نماز کے لیے اذان دی جاتی ہے تو شیطان پیٹھ پھیر کر بھاگ جاتا ہے... تاکہ اذان نہ سنے...‘‘",n:"اور جب اقامت کہی جاتی ہے تو وہ پھر بھاگ جاتا ہے۔ دونوں پکاروں کے درمیان وہ وسوسہ ڈالنے واپس آتا ہے۔",r:"Sahih al-Bukhari 608 • Sahih Muslim 389"},
+ {q:"’’جب تم میں سے کوئی سوتا ہے تو شیطان اس کے سر کے پیچھے تین گرہیں لگا دیتا ہے...‘‘",n:"ہر گرہ پر وہ پڑھتا ہے: ’رات لمبی ہے، سوتے رہو۔‘ ذکر، وضو اور نماز انہیں ایک ایک کر کے کھول دیتے ہیں۔",r:"Sahih al-Bukhari 1142 • Sahih Muslim 776"},
+ {q:"’’شیطان اپنے بائیں ہاتھ سے کھاتا ہے۔‘‘",n:"نبی ﷺ نے ایک شخص کو ہدایت فرمائی: ’’اپنے دائیں ہاتھ سے کھاؤ۔‘‘ دائیں ہاتھ سے کھانا پینا شیطان کے طریقے سے روزمرہ عملی جدائی ہے۔",r:"Sahih Muslim 2020"},
+ {q:"’’جمائی شیطان کی طرف سے ہے...‘‘",n:"’’...پس جب تم میں سے کسی کو جمائی آئے تو جتنا ہو سکے اسے روکے، کیونکہ جب کوئی (منہ کھول کر) جمائی لیتا ہے تو شیطان ہنستا ہے۔‘‘ اور اللہ چھینک کو پسند اور جمائی کو ناپسند فرماتا ہے۔",r:"Sahih al-Bukhari 3289 • Sahih Muslim 2994"},
+ {q:"’’اللہ کا نام لو، دروازے بند کرو، مشکیزوں کے منہ باندھو، چراغ بجھا دو...‘‘",n:"’’...کیونکہ شیطان بند دروازہ نہیں کھولتا۔‘‘ یہ حفاظت کا رات کا معمول ہے جو خود نبی ﷺ نے سکھایا۔",r:"Sahih al-Bukhari 3304 • Sahih Muslim 2012"},
+ {q:"’’جب کوئی شخص اپنے گھر میں داخل ہو اور اللہ کا نام لے... تو شیطان (اپنے ساتھیوں سے) کہتا ہے: ’تمہارے لیے نہ ٹھکانہ ہے نہ کھانا۔‘‘‘",n:"اگر وہ اللہ کا نام لیے بغیر داخل ہو تو شیطان کہتا ہے: ’تمہیں ٹھکانہ مل گیا۔‘ کھانے پر بھی یہی ہے: بسم اللہ فیصلہ کرتی ہے کہ آپ کے دسترخوان پر کون ہے۔",r:"Sahih Muslim 2017"},
+ {q:"’’جو رات کو آیت الکرسی پڑھے گا صبح تک کوئی شیطان اس کے قریب نہیں آئے گا۔‘‘",n:"نبی ﷺ نے اس بات کو سچ قرار دیا — حالانکہ ابو ہریرہ رضی اللہ عنہ کو بتانے والا شیطان تھا: ’’اس نے تم سے سچ کہا، اگرچہ وہ جھوٹا ہے۔‘‘",r:"Sahih al-Bukhari 2311"}]
+};
+var hg=document.getElementById('hadithGrid');
+function buildHadiths(){hg.innerHTML='';hadiths[LANG].forEach(function(h){var d=document.createElement('div');d.className='hadith-card';d.innerHTML='<div style="color:var(--gold2);font-size:20px">❝</div><blockquote>'+h.q+'</blockquote><p>'+h.n+'</p><span class="ref gold">'+h.r+'</span>';hg.appendChild(d)})}
+var quizData={
+en:[
+ {q:"According to the Qur'an, Iblis was from which creation?",o:["The angels","The jinn","Mankind","The animals"],a:1,r:"Qur'an 18:50 — “He was of the jinn and departed from the command of his Lord.”"},
+ {q:"From what was Iblis created?",o:["Clay","Light","Fire","Water"],a:2,r:"Qur'an 15:27 & 38:76 — “You created me from fire and created him from clay.”"},
+ {q:"Why did Iblis refuse to prostrate to Adam?",o:["He did not hear the command","He was asleep","Pride — he said “I am better than him”","He feared Adam"],a:2,r:"Qur'an 7:12 — “I am better than him. You created me from fire and created him from clay.”"},
+ {q:"What did Allah call Satan for mankind, repeatedly?",o:["A hidden friend","A clear / open enemy","A teacher","A test with no danger"],a:1,r:"Qur'an 2:168, 2:208, 12:5, 35:6, 36:60 — ‘aduwwun mubin: a clear enemy."},
+ {q:"Until when did Iblis ask for respite?",o:["Until Adam died","For 100 years","Until the Day they are resurrected","He asked for no respite"],a:2,r:"Qur'an 7:14–15 & 15:36–38 — respite until the Day of Resurrection."},
+ {q:"From which directions did Iblis vow to come to mankind?",o:["Only from the front","From above and below","From front, behind, right and left","Only in dreams"],a:2,r:"Qur'an 7:17 — front, behind, right and left."},
+ {q:"Whom did Iblis admit he cannot mislead?",o:["The rich","Allah's sincere / chosen servants","The strong","Kings"],a:1,r:"Qur'an 15:39–40 & 38:82–83 — “Except Your chosen servants among them.”"},
+ {q:"What does Satan threaten people with, to stop them giving charity?",o:["Illness","Poverty","Rain","Loneliness"],a:1,r:"Qur'an 2:268 — “Satan threatens you with poverty and orders you to immorality.”"},
+ {q:"What does Allah promise in the same verse (2:268)?",o:["Wealth for everyone instantly","Forgiveness and bounty","No tests at all","Fame"],a:1,r:"Qur'an 2:268 — “while Allah promises you forgiveness from Him and bounty.”"},
+ {q:"What should you do before reciting the Qur'an?",o:["Eat first","Seek refuge in Allah from Satan","Sleep first","Nothing special"],a:1,r:"Qur'an 16:98 — “Seek refuge in Allah from Satan, the expelled.”"},
+ {q:"What happens when the Adhan is called, according to Bukhari & Muslim?",o:["Satan sleeps","Satan turns and flees","Satan listens happily","Nothing"],a:1,r:"Sahih al-Bukhari 608 • Sahih Muslim 389 — Satan flees when the Adhan and Iqamah are called."},
+ {q:"The Prophet ﷺ said Satan circulates in the human like what?",o:["Water in a river","Blood in the body","Wind in trees","Sand in a desert"],a:1,r:"Sahih al-Bukhari 2038 • Sahih Muslim 2175 — “as blood circulates.”"},
+ {q:"With which hand does Satan eat, according to Sahih Muslim?",o:["Right hand","Both hands","Left hand","He does not eat"],a:2,r:"Sahih Muslim 2020 — “Satan eats with his left hand.”"},
+ {q:"On the Day of Judgment, what will Satan say to his followers?",o:["“I forced you”","“Allah's promise was true; I betrayed my promise; I had no authority over you — I only invited you”","“Blame Allah”","He will say nothing"],a:1,r:"Qur'an 14:22 — Satan's own speech disowning his followers."},
+ {q:"What was the first sin in Iblis's story?",o:["Theft","Murder","Pride / arrogance","Lying to Adam"],a:2,r:"Qur'an 7:12 & 38:74–76 — he was arrogant and said “I am better than him.”"},
+ {q:"What did Allah warn Adam and his wife about Satan?",o:["That he was their friend","That he is an enemy to them both — let him not remove you from Paradise","To follow his advice","Nothing"],a:1,r:"Qur'an 20:117 — “Indeed this is an enemy to you and to your wife.”"},
+ {q:"What has Satan made his party forget, according to Surah Al-Mujadila?",o:["Their wealth","The remembrance of Allah","Their names","Their homes"],a:1,r:"Qur'an 58:19 — “Satan has overcome them and made them forget the remembrance of Allah.”"},
+ {q:"If an evil suggestion from Satan comes to you, what does Allah command?",o:["Follow it once","Ignore Allah and think more","Seek refuge in Allah — He is Hearing, Knowing","Tell everyone your sin"],a:2,r:"Qur'an 7:200 & 41:36 — “Seek refuge in Allah.”"},
+ {q:"How does Satan approach sin — according to the warning about his “footsteps”?",o:["All at once, openly","Step by step","Only once in a lifetime","Only to non-Muslims"],a:1,r:"Qur'an 2:168, 2:208 & 24:21 — “Do not follow the footsteps of Satan.”"},
+ {q:"Who has NO authority from Satan over them?",o:["Those who believe and rely upon their Lord","Those who never pray","Those who follow Satan","Those who forget Allah"],a:0,r:"Qur'an 16:99 — “No authority over those who have believed and rely upon their Lord.”"}],
+ur:[
+ {q:"قرآن کے مطابق ابلیس کس مخلوق میں سے تھا؟",o:["فرشتے","جنات","انسان","جانور"],a:1,r:"قرآن 18:50 — ’’وہ جنات میں سے تھا اور اپنے رب کے حکم سے نکل گیا۔‘‘"},
+ {q:"ابلیس کو کس چیز سے پیدا کیا گیا؟",o:["مٹی","نور","آگ","پانی"],a:2,r:"قرآن 15:27 اور 38:76 — ’’تو نے مجھے آگ سے پیدا کیا اور اسے مٹی سے پیدا کیا۔‘‘"},
+ {q:"ابلیس نے آدم کو سجدہ کرنے سے انکار کیوں کیا؟",o:["اس نے حکم نہیں سنا","وہ سو رہا تھا","تکبر — اس نے کہا ’میں اس سے بہتر ہوں‘","وہ آدم سے ڈر گیا"],a:2,r:"قرآن 7:12 — ’’میں اس سے بہتر ہوں۔ تو نے مجھے آگ سے پیدا کیا اور اسے مٹی سے پیدا کیا۔‘‘"},
+ {q:"اللہ نے انسان کے لیے شیطان کو بار بار کیا کہا؟",o:["چھپا ہوا دوست","کھلا / واضح دشمن","استاد","بے خطر آزمائش"],a:1,r:"قرآن 2:168، 2:208، 12:5، 35:6، 36:60 — عدو مبین: کھلا دشمن۔"},
+ {q:"ابلیس نے کب تک مہلت مانگی؟",o:["آدم کی وفات تک","100 سال","اس دن تک جب لوگ اٹھائے جائیں گے","اس نے کوئی مہلت نہیں مانگی"],a:2,r:"قرآن 7:14–15 اور 15:36–38 — قیامت کے دن تک مہلت۔"},
+ {q:"ابلیس نے انسان کے پاس کن سمتوں سے آنے کی قسم کھائی؟",o:["صرف سامنے سے","اوپر اور نیچے سے","سامنے، پیچھے، دائیں اور بائیں سے","صرف خوابوں میں"],a:2,r:"قرآن 7:17 — سامنے، پیچھے، دائیں اور بائیں۔"},
+ {q:"ابلیس نے اعتراف کیا کہ وہ کنہیں گمراہ نہیں کر سکتا؟",o:["امیر لوگ","اللہ کے مخلص / چنے ہوئے بندے","طاقتور لوگ","بادشاہ"],a:1,r:"قرآن 15:39–40 اور 38:82–83 — ’’سوائے تیرے چنے ہوئے بندوں کے۔‘‘"},
+ {q:"صدقہ دینے سے روکنے کے لیے شیطان لوگوں کو کس چیز سے ڈراتا ہے؟",o:["بیماری","محتاجی","بارش","تنہائی"],a:1,r:"قرآن 2:268 — ’’شیطان تمہیں محتاجی سے ڈراتا ہے اور بے حیائی کا حکم دیتا ہے۔‘‘"},
+ {q:"اسی آیت (2:268) میں اللہ کیا وعدہ کرتا ہے؟",o:["سب کو فوراً دولت","مغفرت اور فضل (بھلائی)","کوئی آزمائش نہیں","شہرت"],a:1,r:"قرآن 2:268 — ’’جبکہ اللہ تم سے اپنی مغفرت اور فضل کا وعدہ کرتا ہے۔‘‘"},
+ {q:"قرآن کی تلاوت سے پہلے آپ کو کیا کرنا چاہیے؟",o:["پہلے کھانا کھائیں","شیطان سے اللہ کی پناہ مانگیں","پہلے سوئیں","کچھ خاص نہیں"],a:1,r:"قرآن 16:98 — ’’مردود شیطان سے اللہ کی پناہ مانگو۔‘‘"},
+ {q:"بخاری و مسلم کے مطابق جب اذان دی جاتی ہے تو کیا ہوتا ہے؟",o:["شیطان سو جاتا ہے","شیطان پیٹھ پھیر کر بھاگ جاتا ہے","شیطان خوشی سے سنتا ہے","کچھ نہیں"],a:1,r:"صحیح بخاری 608 • صحیح مسلم 389 — اذان اور اقامت پر شیطان بھاگ جاتا ہے۔"},
+ {q:"نبی ﷺ نے فرمایا شیطان انسان میں کس کی طرح گردش کرتا ہے؟",o:["دریا میں پانی","جسم میں خون","درختوں میں ہوا","صحرا میں ریت"],a:1,r:"صحیح بخاری 2038 • صحیح مسلم 2175 — ’’جیسے خون گردش کرتا ہے۔‘‘"},
+ {q:"صحیح مسلم کے مطابق شیطان کس ہاتھ سے کھاتا ہے؟",o:["دایاں ہاتھ","دونوں ہاتھ","بایاں ہاتھ","وہ نہیں کھاتا"],a:2,r:"صحیح مسلم 2020 — ’’شیطان اپنے بائیں ہاتھ سے کھاتا ہے۔‘‘"},
+ {q:"قیامت کے دن شیطان اپنے پیروکاروں سے کیا کہے گا؟",o:["’’میں نے تمہیں مجبور کیا تھا‘‘","’’اللہ کا وعدہ سچا تھا؛ میں نے وعدہ خلافی کی؛ مجھے تم پر کوئی زور نہ تھا — میں نے صرف بلایا تھا‘‘","’’اللہ کو ملامت کرو‘‘","وہ کچھ نہیں کہے گا"],a:1,r:"قرآن 14:22 — شیطان کی اپنی تقریر جس میں وہ اپنے پیروکاروں سے لاتعلقی کرتا ہے۔"},
+ {q:"ابلیس کی کہانی میں پہلا گناہ کیا تھا؟",o:["چوری","قتل","تکبر / غرور","آدم سے جھوٹ"],a:2,r:"قرآن 7:12 اور 38:74–76 — وہ متکبر ہوا اور کہا ’میں اس سے بہتر ہوں۔‘"},
+ {q:"اللہ نے آدم اور ان کی بیوی کو شیطان کے بارے میں کیا تنبیہ کی؟",o:["کہ وہ ان کا دوست ہے","کہ وہ دونوں کا دشمن ہے — وہ تمہیں جنت سے نہ نکلوا دے","کہ اس کی صلاح مانیں","کچھ نہیں"],a:1,r:"قرآن 20:117 — ’’بے شک یہ تمہارا اور تمہاری بیوی کا دشمن ہے۔‘‘"},
+ {q:"سورۃ المجادلہ کے مطابق شیطان نے اپنے گروہ کو کیا بھلا دیا ہے؟",o:["ان کی دولت","اللہ کی یاد","ان کے نام","ان کے گھر"],a:1,r:"قرآن 58:19 — ’’شیطان ان پر غالب آ گیا اور اس نے انہیں اللہ کی یاد بھلا دی۔‘‘"},
+ {q:"اگر شیطان کی طرف سے برا وسوسہ آئے تو اللہ کیا حکم دیتا ہے؟",o:["ایک بار اس پر عمل کرو","اللہ کو نظر انداز کر کے مزید سوچو","اللہ کی پناہ مانگو — وہ سننے والا، جاننے والا ہے","اپنا گناہ سب کو بتاؤ"],a:2,r:"قرآن 7:200 اور 41:36 — ’’اللہ کی پناہ مانگو۔‘‘"},
+ {q:"شیطان گناہ کی طرف کیسے لے جاتا ہے — اس کے ’قدموں‘ کی تنبیہ کے مطابق؟",o:["ایک ساتھ، کھلے عام","قدم بہ قدم","زندگی میں صرف ایک بار","صرف غیر مسلموں کو"],a:1,r:"قرآن 2:168، 2:208 اور 24:21 — ’’شیطان کے قدموں کی پیروی نہ کرو۔‘‘"},
+ {q:"کن لوگوں پر شیطان کو کوئی زور حاصل نہیں؟",o:["جو ایمان لائیں اور اپنے رب پر بھروسا کریں","جو کبھی نماز نہ پڑھیں","جو شیطان کی پیروی کریں","جو اللہ کو بھول جائیں"],a:0,r:"قرآن 16:99 — ’’ان پر اس کا کوئی زور نہیں جو ایمان لائے اور اپنے رب پر بھروسا رکھتے ہیں۔‘‘"}]
+};
+var qi=0, score=0, answered=false, quizChoice=-1;
+var quizInner=document.getElementById('quizInner');
+function renderQuiz(){
+  answered=false; quizChoice=-1;
+  if(qi>=20){renderEnd();return}
+  var quiz=quizData[LANG]; var item=quiz[qi]; var letters=["A","B","C","D"];
+  quizInner.innerHTML='<div class="qmeta"><span>'+S('q_of').replace('{n}',qi+1)+'</span><span>'+S('score').replace('{n}',score)+'</span></div><div class="progress"><i style="width:'+(qi/20*100)+'%"></i></div><h3>'+item.q+'</h3><div class="options">'+item.o.map(function(o,i){return '<button class="opt" data-i="'+i+'"><span class="letter">'+letters[i]+'</span><span>'+o+'</span></button>'}).join('')+'</div><div class="feedback" id="fb"></div>';
+  quizInner.querySelectorAll('.opt').forEach(function(btn){btn.onclick=function(){answer(+btn.dataset.i)}});
+}
+function answer(i){
+  if(answered)return; answered=true; quizChoice=i;
+  var quiz=quizData[LANG]; var item=quiz[qi]; var correct=i===item.a; if(correct)score++;
+  paintAnswer();
+}
+function paintAnswer(){
+  if(quizChoice<0)return; var quiz=quizData[LANG]; var item=quiz[qi]; var correct=quizChoice===item.a;
+  quizInner.querySelectorAll('.opt').forEach(function(b,j){b.disabled=true; if(j===item.a)b.classList.add('correct'); else if(j===quizChoice)b.classList.add('wrong')});
+  var fb=document.getElementById('fb'); if(!fb)return; fb.classList.add('show');
+  fb.innerHTML='<strong style="font-size:18px">'+(correct?S('correct'):S('wrong'))+'</strong><p style="margin:8px 0;color:#e6efe9">'+item.r+'</p><button class="btn btn-gold" id="nextBtn">'+(qi===19?S('result'):S('next'))+'</button>';
+  document.getElementById('nextBtn').onclick=function(){qi++;renderQuiz();window.scrollTo({top:document.getElementById('quiz').offsetTop-70,behavior:'smooth'})};
+}
+function renderEnd(){
+  var msg= score>=18?S('msg1'): score>=14?S('msg2'): score>=10?S('msg3'):S('msg4');
+  quizInner.innerHTML='<div class="qmeta"><span>'+S('complete')+'</span><span>'+S('answered')+'</span></div><div class="progress"><i style="width:100%"></i></div><div class="score-big">'+score+' / 20</div><p style="text-align:center;font-size:19px;max-width:620px;margin:10px auto">'+msg+'</p><p style="text-align:center;font-style:italic;color:#ffe9a8">'+(LANG==='ur'?'’’بے شک شیطان تمہارا دشمن ہے، پس تم بھی اسے دشمن ہی سمجھو۔‘‘ — قرآن 35:6':'“Indeed, Satan is an enemy to you; so take him as an enemy.” — Qur\'an 35:6')+'</p><div style="text-align:center;margin-top:18px"><button class="btn btn-gold" onclick="restartQuiz()">'+S('retake')+'</button> <a class="btn btn-white" href="#shield">'+S('review')+'</a></div>';
+}
+function restartQuiz(){qi=0;score=0;renderQuiz()}
+function setLang(l){
+  var wasAnswered=answered, prevChoice=quizChoice, prevQi=qi, prevScore=score;
+  LANG=l;
+  document.documentElement.lang=(l==='ur'?'ur':'en');
+  document.documentElement.dir=(l==='ur'?'rtl':'ltr');
+  document.body.classList.toggle('ur',l==='ur');
+  document.getElementById('langEn').classList.toggle('active',l==='en');
+  document.getElementById('langUr').classList.toggle('active',l==='ur');
+  applyStatic(); buildTL(); showDir(curDir); buildTactics(); buildShield(); buildHadiths();
+  qi=prevQi; score=prevScore;
+  if(prevQi>=20){renderEnd()}
+  else if(wasAnswered && prevChoice>=0){renderQuizPreserve(prevChoice)}
+  else{renderQuiz()}
+}
+function renderQuizPreserve(choice){
+  renderQuiz();
+  answered=true; quizChoice=choice;
+  paintAnswer();
+}
+buildTL(); showDir(0); buildTactics(); buildShield(); buildHadiths(); renderQuiz();
+</script>
+</body>
+</html>
